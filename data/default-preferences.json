@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "target_titles": ["Business Analyst", "Data Analyst", "Reporting Analyst"],
+  "category_priority": ["Business Analysis", "Data Analysis", "Operations", "Customer Success", "Teaching / English"],
+  "keywords": ["business analysis", "requirements gathering", "SQL", "Excel", "dashboards", "stakeholder communication"],
+  "excluded_industries": [],
+  "target_countries": ["Egypt", "United Arab Emirates", "Saudi Arabia", "Remote worldwide"],
+  "min_salary": 0,
+  "salary_currency": "USD",
+  "salary_period": "month",
+  "employment_types": ["full-time", "part-time", "contract"],
+  "remote_preference": ["remote", "hybrid"],
+  "max_weekly_hours": 45,
+  "preferred_hours": "flexible, mostly evenings",
+  "required_skills": ["Excel", "SQL", "Requirements gathering", "Stakeholder communication", "English"],
+  "profile_skills": ["Excel (advanced)", "SQL (basic)", "Python / Pandas (basic)", "Customer service and technical support (4 years)", "English (fluent)", "Business analysis (studying, IBM track on Coursera)", "Reporting and dashboards", "Spanish (B1)"],
+  "excluded_companies": [],
+  "excluded_job_types": ["unpaid internship", "commission-only"],
+  "notes": ""
+}

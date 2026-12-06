@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "generated_at": null,
+  "generated_by": "Instinct",
+  "notes": "Published by Instinct after a job search run. An empty jobs array means no verified opportunities have been published yet. Never add invented or unverified listings here.",
+  "jobs": []
+}
