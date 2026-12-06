@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ehab Job Hub</title>
+<meta name="description" content="Personal job-search dashboard: verified opportunities, preferences, application tracker and documents.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f6feb'/><text x='32' y='44' font-size='28' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'>EJ</text></svg>">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<a class="skip-link" href="#view">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/dashboard">
+      <span class="logo" aria-hidden="true">EJ</span>
+      <span class="brand-text"><strong>Ehab Job Hub</strong><small>Personal job-search dashboard</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+      <a href="#/jobs" data-nav="jobs">Jobs</a>
+      <a href="#/preferences" data-nav="preferences">Preferences</a>
+      <a href="#/tracker" data-nav="tracker">Tracker</a>
+      <a href="#/documents" data-nav="documents">Documents</a>
+      <a href="#/history" data-nav="history">History</a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">◐</button>
+  </div>
+</header>
+
+<main id="view" class="wrap" tabindex="-1"></main>
+
+<footer class="footer">
+  <span id="footer-status">Loading data…</span>
+  <span class="sep">·</span>
+  <span>Private notes stay in this browser. Nothing here searches for jobs by itself.</span>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
