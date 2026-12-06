@@ -1,7 +1,69 @@
 {
   "schema_version": 1,
-  "generated_at": null,
+  "generated_at": "2026-12-06T17:50:00Z",
   "generated_by": "Instinct",
-  "notes": "Published by Instinct after a job search run. An empty jobs array means no verified opportunities have been published yet. Never add invented or unverified listings here.",
-  "jobs": []
+  "notes": "Published by Instinct after a job search run. Jobs scored below 70 are possible matches that need review, not recommendations.",
+  "jobs": [
+    {
+      "id": "job-2026-12-06-001",
+      "company": "Manara",
+      "title": "Technical Support Specialist (Egypt)",
+      "category": "Remote Customer Support",
+      "location": "Remote (Egypt)",
+      "remote_type": "remote",
+      "eligible_countries": [
+        "Egypt"
+      ],
+      "employment_type": "full-time",
+      "weekly_hours": 40,
+      "salary": null,
+      "currency": "",
+      "salary_period": "month",
+      "seniority": "entry-mid",
+      "description": "Main support contact for Egyptian learners and educators on a new Google-partnered program. Own chat, email and WhatsApp conversations, write help articles in English and Arabic, improve the chatbot, build HubSpot dashboards and workflows, support on-site coordinators. Full-time, 8 hours/day, flexible schedule that may split across mornings and evenings.",
+      "requirements": [
+        "Native Arabic, Modern Standard Arabic and Egyptian dialect",
+        "Excellent English",
+        "1+ years customer or technical support",
+        "Hands-on HubSpot (tickets, workflows, dashboards)",
+        "Support automation experience (chatbots, canned responses)",
+        "Help-center article writing",
+        "User activation or community management"
+      ],
+      "source_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
+      "official_company_url": "https://manara.breezy.hr/",
+      "application_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
+      "posted_date": "2026-11-26",
+      "deadline": "",
+      "last_verified": "2026-12-06",
+      "verification_status": "verified",
+      "verification_evidence": "Live on Manara's own Breezy HR careers page (manara.breezy.hr) on 6 Dec 2026; page states Remote (Egypt), full-time, 8 hours/day. Posting date 26 Nov 2026 from listing metadata. Salary not stated, so the pay floor is unchecked.",
+      "match_score": 68,
+      "match_reasons": [
+        "POSSIBLE MATCH, NEEDS REVIEW. Not a recommendation: score is below 70.",
+        "3+ years of chat and email support at Vodafone UK",
+        "Native Arabic and professional English",
+        "Remote and Egypt-based",
+        "Python and reporting skills help with dashboards and automation"
+      ],
+      "matching_skills": [
+        "Customer and technical support",
+        "Chat and email",
+        "Arabic and English",
+        "Escalation and issue reporting",
+        "Reporting"
+      ],
+      "skill_gaps": [
+        "No HubSpot experience on his CV",
+        "No chatbot setup or knowledge-base writing experience on his CV",
+        "No community management experience"
+      ],
+      "risk_flags": [
+        "Full-time 8 hours/day",
+        "Flexible split shifts, evenings possible",
+        "Salary not stated"
+      ],
+      "added_at": "2026-12-06T17:50:00Z"
+    }
+  ]
 }
