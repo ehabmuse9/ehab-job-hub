@@ -1,7 +1,137 @@
 {
   "schema_version": 1,
-  "generated_at": null,
-  "generated_by": "Instinct",
-  "notes": "Published by Instinct after a job search run. An empty jobs array means no verified opportunities have been published yet. Never add invented or unverified listings here.",
-  "jobs": []
+  "generated_at": "2026-12-06T12:00:00Z",
+  "generated_by": "test fixture (temporary, reverted after testing)",
+  "notes": "TEMPORARY TEST DATA. Not real listings.",
+  "jobs": [
+    {
+      "id": "job-test-001",
+      "company": "Nile Analytics (test fixture)",
+      "title": "Business Analyst",
+      "category": "Business Analysis",
+      "location": "Remote (MENA)",
+      "remote_type": "remote",
+      "eligible_countries": [
+        "Egypt",
+        "United Arab Emirates"
+      ],
+      "employment_type": "full-time",
+      "weekly_hours": 40,
+      "salary": 28000,
+      "currency": "EGP",
+      "salary_period": "month",
+      "seniority": "mid",
+      "description": "Test fixture description used to check the job detail view.\nSecond line of the description.",
+      "requirements": [
+        "SQL",
+        "Excel",
+        "Requirements gathering",
+        "Stakeholder communication"
+      ],
+      "source_url": "https://example.com/jobs/1",
+      "official_company_url": "https://example.com",
+      "application_url": "https://example.com/jobs/1/apply",
+      "posted_date": "2026-12-01",
+      "deadline": "2026-12-31",
+      "last_verified": "2026-12-06",
+      "verification_status": "verified",
+      "verification_evidence": "Test fixture: listing checked on the company careers page.",
+      "match_score": 84,
+      "match_reasons": [
+        "Excel and SQL are core to the role",
+        "Your customer service background fits stakeholder work"
+      ],
+      "matching_skills": [
+        "Excel",
+        "SQL"
+      ],
+      "skill_gaps": [
+        "Power BI"
+      ],
+      "risk_flags": [],
+      "added_at": "2026-12-06T11:00:00Z"
+    },
+    {
+      "id": "job-test-002",
+      "company": "Delta Retail (test fixture)",
+      "title": "Data Analyst (part-time)",
+      "category": "Data Analysis",
+      "location": "Cairo, Egypt",
+      "remote_type": "hybrid",
+      "eligible_countries": [
+        "Egypt"
+      ],
+      "employment_type": "part-time",
+      "weekly_hours": 20,
+      "salary": 12000,
+      "currency": "EGP",
+      "salary_period": "month",
+      "seniority": "junior",
+      "description": "Test fixture description for a part-time role.",
+      "requirements": [
+        "Excel",
+        "Reporting"
+      ],
+      "source_url": "https://example.com/jobs/2",
+      "official_company_url": "https://example.com",
+      "application_url": "https://example.com/jobs/2/apply",
+      "posted_date": "2026-11-28",
+      "deadline": "",
+      "last_verified": "2026-12-05",
+      "verification_status": "unverified",
+      "verification_evidence": "Only seen on an aggregator; company site not checked yet.",
+      "match_score": 61,
+      "match_reasons": [
+        "Part-time hours fit"
+      ],
+      "matching_skills": [
+        "Excel"
+      ],
+      "skill_gaps": [
+        "SQL"
+      ],
+      "risk_flags": [
+        "Salary not stated in the original posting"
+      ],
+      "added_at": "2026-12-05T09:00:00Z"
+    },
+    {
+      "id": "job-test-003",
+      "company": "FastCash Hiring (test fixture)",
+      "title": "Remote Data Entry",
+      "category": "Data Analysis",
+      "location": "Remote worldwide",
+      "remote_type": "remote",
+      "eligible_countries": [
+        "Worldwide"
+      ],
+      "employment_type": "contract",
+      "weekly_hours": 0,
+      "salary": 3000,
+      "currency": "USD",
+      "salary_period": "month",
+      "seniority": "entry",
+      "description": "Test fixture description for a suspicious listing.",
+      "requirements": [],
+      "source_url": "https://example.com/jobs/3",
+      "official_company_url": "",
+      "application_url": "https://example.com/jobs/3/apply",
+      "posted_date": "2026-12-04",
+      "deadline": "",
+      "last_verified": "2026-12-04",
+      "verification_status": "suspicious",
+      "verification_evidence": "Domain registered three weeks ago; asks applicants to pay a fee.",
+      "match_score": 35,
+      "match_reasons": [],
+      "matching_skills": [],
+      "skill_gaps": [
+        "Excel"
+      ],
+      "risk_flags": [
+        "Recruiter domain registered 3 weeks ago",
+        "Asks for a fee to apply"
+      ],
+      "added_at": "2026-12-04T08:00:00Z"
+    }
+  ]
 }
