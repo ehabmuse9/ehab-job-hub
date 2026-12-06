@@ -222,7 +222,8 @@ tbody tr:last-child td { border-bottom: 0; }
   .wrap { padding: 1rem .75rem 3rem; }
   .topbar-inner { flex-wrap: wrap; padding: .5rem .75rem; }
   .brand-text small { display: none; }
-  .nav { order: 3; width: 100%; flex-basis: 100%; }
+  .nav { order: 3; width: 100%; flex-basis: 100%; flex-wrap: wrap; overflow: visible; }
+  .nav a { padding: .35rem .5rem; font-size: .82rem; }
   .icon-btn { margin-left: auto; }
   h1 { font-size: 1.28rem; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
