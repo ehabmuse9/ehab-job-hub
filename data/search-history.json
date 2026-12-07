@@ -1,4 +1,25 @@
 {
-  "schema_version": 1,
-  "runs": []
+ "schema_version": 1,
+ "runs": [
+  {
+   "run_id": "run-2026-12-07",
+   "date": "2026-12-07",
+   "started_at": "2026-12-07T07:46:00Z",
+   "finished_at": "2026-12-07T07:55:00Z",
+   "candidates_reviewed": 45,
+   "verified": 5,
+   "newly_published": 4,
+   "rejected_or_skipped": 40,
+   "published_job_ids": [
+    "job-2026-12-07-001",
+    "job-2026-12-07-002",
+    "job-2026-12-07-003",
+    "job-2026-12-07-004"
+   ],
+   "rechecked_job_ids": [
+    "job-2026-12-06-001"
+   ],
+   "notes": "Searched ATS boards directly (Greenhouse, Ashby, Workable, Breezy, Recruitee, Pinpoint, Lever, SmartRecruiters, JazzHR, FreshTeam). Four new verified roles at 70+ with tailored CVs. Rejected for 12-hour or 2-2 shift patterns, 3+ years experience requirements, US-only or LatAm-only hiring, on-site or hybrid work, or aggregator-only listings with no official page. Finch Care part-time support role left pending: country eligibility still unstated."
+  }
+ ]
 }
