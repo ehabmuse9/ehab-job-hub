@@ -1,69 +1,309 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-12-06T17:50:00Z",
-  "generated_by": "Instinct",
-  "notes": "Published by Instinct after a job search run. Jobs scored below 70 are possible matches that need review, not recommendations.",
-  "jobs": [
-    {
-      "id": "job-2026-12-06-001",
-      "company": "Manara",
-      "title": "Technical Support Specialist (Egypt)",
-      "category": "Remote Customer Support",
-      "location": "Remote (Egypt)",
-      "remote_type": "remote",
-      "eligible_countries": [
-        "Egypt"
-      ],
-      "employment_type": "full-time",
-      "weekly_hours": 40,
-      "salary": null,
-      "currency": "",
-      "salary_period": "month",
-      "seniority": "entry-mid",
-      "description": "Main support contact for Egyptian learners and educators on a new Google-partnered program. Own chat, email and WhatsApp conversations, write help articles in English and Arabic, improve the chatbot, build HubSpot dashboards and workflows, support on-site coordinators. Full-time, 8 hours/day, flexible schedule that may split across mornings and evenings.",
-      "requirements": [
-        "Native Arabic, Modern Standard Arabic and Egyptian dialect",
-        "Excellent English",
-        "1+ years customer or technical support",
-        "Hands-on HubSpot (tickets, workflows, dashboards)",
-        "Support automation experience (chatbots, canned responses)",
-        "Help-center article writing",
-        "User activation or community management"
-      ],
-      "source_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
-      "official_company_url": "https://manara.breezy.hr/",
-      "application_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
-      "posted_date": "2026-11-26",
-      "deadline": "",
-      "last_verified": "2026-12-06",
-      "verification_status": "verified",
-      "verification_evidence": "Live on Manara's own Breezy HR careers page (manara.breezy.hr) on 6 Dec 2026; page states Remote (Egypt), full-time, 8 hours/day. Posting date 26 Nov 2026 from listing metadata. Salary not stated, so the pay floor is unchecked.",
-      "match_score": 68,
-      "match_reasons": [
-        "POSSIBLE MATCH, NEEDS REVIEW. Not a recommendation: score is below 70.",
-        "3+ years of chat and email support at Vodafone UK",
-        "Native Arabic and professional English",
-        "Remote and Egypt-based",
-        "Python and reporting skills help with dashboards and automation"
-      ],
-      "matching_skills": [
-        "Customer and technical support",
-        "Chat and email",
-        "Arabic and English",
-        "Escalation and issue reporting",
-        "Reporting"
-      ],
-      "skill_gaps": [
-        "No HubSpot experience on his CV",
-        "No chatbot setup or knowledge-base writing experience on his CV",
-        "No community management experience"
-      ],
-      "risk_flags": [
-        "Full-time 8 hours/day",
-        "Flexible split shifts, evenings possible",
-        "Salary not stated"
-      ],
-      "added_at": "2026-12-06T17:50:00Z"
-    }
-  ]
+ "schema_version": 1,
+ "generated_at": "2026-12-07T07:55:00Z",
+ "generated_by": "Instinct",
+ "notes": "Published by Instinct after a job search run. Jobs scored below 70 are possible matches that need review, not recommendations. Nothing has been submitted to any employer.",
+ "jobs": [
+  {
+   "id": "job-2026-12-07-001",
+   "company": "Concentrix",
+   "title": "Fintech Customer Care (English Speakers, Work at Home)",
+   "category": "Remote Customer Support",
+   "location": "Work from home (Cairo, Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": 40,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry-mid",
+   "description": "Work-from-home customer care for a fintech client serving the Europe region. Handle inquiries by email, phone and chat through Zendesk, troubleshoot product and platform issues, own cases to resolution, escalate complex cases to L2 technical support, contribute to the knowledge base. Fixed 10:00-19:00 Cairo time shift, Saturday and Sunday off.",
+   "requirements": [
+    "English proficiency B2 or above",
+    "1-3 years of customer support experience",
+    "Strong written and verbal communication",
+    "Experience within fintech, payments or financial software"
+   ],
+   "source_url": "https://jobs.concentrix.com/ar/job/?id=EG-5162",
+   "official_company_url": "https://jobs.concentrix.com",
+   "application_url": "https://jobs.concentrix.com/ar/job/?id=EG-5162",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-07",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Concentrix's own careers site (jobs.concentrix.com, requisition EG-5162) on 7 Dec 2026. Page states Work from Home, working hours 10:00-19:00 Cairo time, fixed shift, Saturday and Sunday off, 1-3 years customer support, English B2+. Salary not stated, so the pay floor is unchecked.",
+   "match_score": 84,
+   "match_reasons": [
+    "STRONG MATCH.",
+    "3.5 years of UK customer support at Vodafone (voice and chat) against 1-3 years required",
+    "Schedule fits his limits exactly: fixed 10:00-19:00, Saturday and Sunday off, no 12-hour shifts",
+    "Work from home in Cairo, no commute",
+    "Zendesk case work, escalation to L2 and knowledge-base contributions match his daily work at Vodafone"
+   ],
+   "matching_skills": [
+    "Customer support by phone, chat and email",
+    "Billing and account troubleshooting",
+    "Escalation handling",
+    "QA and SOP compliance",
+    "English and Arabic"
+   ],
+   "skill_gaps": [
+    "No fintech or payments employer on his CV (Vodafone billing is adjacent, not fintech)",
+    "No Zendesk experience on his CV"
+   ],
+   "risk_flags": [
+    "Salary not stated",
+    "Contact-centre role with productivity and quality metrics",
+    "Fintech experience is listed as a requirement, not a plus"
+   ],
+   "added_at": "2026-12-07T07:55:00Z"
+  },
+  {
+   "id": "job-2026-12-07-002",
+   "company": "Storyteller",
+   "title": "Operations Generalist",
+   "category": "Remote Operations",
+   "location": "Remote (anywhere in Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time contractor",
+   "weekly_hours": 40,
+   "salary": 25000,
+   "currency": "EUR",
+   "salary_period": "year",
+   "seniority": "entry",
+   "description": "Broad operations role at a B2B SaaS stories platform, advertised at more than one level including a junior tier. Work spans product operations (setting up and supporting the software across clients, standing up proof-of-concepts, front-line client support), hiring support, running model evaluations for the AI stack, and owning SaaS and cloud cost. Up to EUR 25,000 per year on a full-time contractor contract.",
+   "requirements": [
+    "A doer who owns ambiguity and ships",
+    "Comfortable talking to developers, reading billing dashboards and taking client calls",
+    "Already using AI tools to move faster",
+    "Junior tier: runs the day-to-day machinery under direction, handles front-line support and proof-of-concepts"
+   ],
+   "source_url": "https://storyteller.applytojob.com/apply/Vn5IZFVhSM/Operations-Generalist",
+   "official_company_url": "https://storyteller.applytojob.com",
+   "application_url": "https://storyteller.applytojob.com/apply/Vn5IZFVhSM/Operations-Generalist",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-07",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Storyteller's own JazzHR careers page (storyteller.applytojob.com) on 7 Dec 2026. Page states Remote, Full Time, Entry Level, up to EUR 25,000 per year on a full-time contractor contract, fully remote working anywhere in Egypt.",
+   "match_score": 76,
+   "match_reasons": [
+    "STRONG MATCH.",
+    "Priority-1 operations role with a junior tier explicitly open",
+    "Remote anywhere in Egypt, full-time contractor",
+    "Pay ceiling of EUR 25,000/year is far above the 5,000 EGP monthly floor",
+    "His support queue ownership, escalation work and Python automation map onto product operations and front-line client support"
+   ],
+   "matching_skills": [
+    "Support operations and queue ownership",
+    "Client communication and calls",
+    "Process documentation and SOPs",
+    "Python automation and web scraping",
+    "Reporting tools",
+    "CRM systems"
+   ],
+   "skill_gaps": [
+    "No hiring or people-management experience on his CV",
+    "No SaaS or cloud cost ownership experience",
+    "No formal AI model evaluation experience"
+   ],
+   "risk_flags": [
+    "Working hours and time-zone overlap are not stated",
+    "Contractor contract, so no local employment benefits",
+    "Pay is stated as 'up to' EUR 25,000; the junior offer may be lower"
+   ],
+   "added_at": "2026-12-07T07:55:00Z"
+  },
+  {
+   "id": "job-2026-12-07-003",
+   "company": "Abwaab",
+   "title": "Customer Support Specialist (Egypt)",
+   "category": "Remote Customer Support",
+   "location": "Remote (Cairo, Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": 40,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry",
+   "description": "Support role at a MENA edtech platform. Answer inbound calls and respond to inquiries across social channels, resolve complaints, follow up on open issues, hit CSAT and response-time targets, and feed recurring issues back to the team. The posting states this is a remote opportunity; shifts include evenings, weekends and holidays.",
+   "requirements": [
+    "0-2 years of customer service experience",
+    "Excellent Arabic and English, written and verbal",
+    "Problem solving and attention to detail",
+    "Flexibility to work shifts including evenings, weekends and holidays",
+    "Zendesk experience desirable",
+    "Must own a laptop"
+   ],
+   "source_url": "https://abwaab.freshteam.com/jobs/-G6AQy1AJiNx/customer-support-specialist",
+   "official_company_url": "https://abwaab.freshteam.com",
+   "application_url": "https://abwaab.freshteam.com/jobs/-G6AQy1AJiNx/customer-support-specialist",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-07",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Abwaab's own FreshTeam careers page on 7 Dec 2026. Page states Customer Support Specialist - Egypt, Cairo, 'this is a remote opportunity', 0-2 years experience, shift flexibility including evenings, weekends and holidays. Salary not stated, so the pay floor is unchecked.",
+   "match_score": 80,
+   "match_reasons": [
+    "STRONG MATCH.",
+    "Same work he already did: inbound calls, chat, complaint resolution and metrics",
+    "Arabic and English, remote in Egypt",
+    "0-2 years required, so he is above the bar rather than below it",
+    "Mentoring four new hires fits their quality and coaching expectations"
+   ],
+   "matching_skills": [
+    "Inbound calls and chat support",
+    "Complaint resolution",
+    "Billing and account issues",
+    "CRM systems",
+    "QA and SOP compliance",
+    "Arabic and English"
+   ],
+   "skill_gaps": [
+    "No Zendesk experience on his CV (listed as desirable)",
+    "No edtech experience"
+   ],
+   "risk_flags": [
+    "Shift work including evenings, weekends and holidays",
+    "Salary not stated",
+    "Requires his own laptop",
+    "The posting asks for the CV through a linked Google Form rather than the ATS"
+   ],
+   "added_at": "2026-12-07T07:55:00Z"
+  },
+  {
+   "id": "job-2026-12-07-004",
+   "company": "Spiralyze",
+   "title": "Junior Analytics Specialist",
+   "category": "Remote Data and Analytics",
+   "location": "Remote (Cairo, Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": 40,
+   "salary": 800,
+   "currency": "USD",
+   "salary_period": "month",
+   "seniority": "entry",
+   "description": "Entry-level web analytics role at a US A/B testing agency: study client website data and build reports in Google Sheets and analytics tools, detect data anomalies and find root causes, gather reporting requirements from project managers, maintain a database of reports, and spot A/B test opportunities. Pay range USD 800-1,200 per month. Flexible hours with a required 8am-12pm EST overlap.",
+   "requirements": [
+    "Strong working knowledge of Google Sheets",
+    "Fluent spoken and written English",
+    "Quick learner across a wide range of client tools",
+    "Strong data literacy and attention to detail",
+    "Nice to have: GA4 and CRM tools such as HubSpot, Marketo or Salesforce",
+    "Nice to have: around one year of analytics experience"
+   ],
+   "source_url": "https://spiralyze.pinpointhq.com/en/postings/7e3576e5-4946-4268-b50d-562432278c3f",
+   "official_company_url": "https://spiralyze.pinpointhq.com",
+   "application_url": "https://spiralyze.pinpointhq.com/en/postings/7e3576e5-4946-4268-b50d-562432278c3f",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-07",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Spiralyze's own Pinpoint careers page (spiralyze.pinpointhq.com) on 7 Dec 2026. Page states Remote (Cairo), fully remote, full time, USD 800-1,200 per month, flexible hours with a required 8am-12pm EST overlap.",
+   "match_score": 74,
+   "match_reasons": [
+    "STRONG MATCH.",
+    "Entry-level analytics role that fits his move from support into data work",
+    "Python, Pandas, scraping and reporting tools are on his CV",
+    "He already did analysis at Vodafone: found repeat-billing patterns and cut repeat contacts by 18%",
+    "Fully remote in Cairo; the required EST overlap is 3pm-7pm Cairo",
+    "USD 800-1,200 per month is far above the 5,000 EGP floor"
+   ],
+   "matching_skills": [
+    "Data analysis and reporting",
+    "Python (Pandas, NumPy)",
+    "Web scraping and data extraction",
+    "Data cleaning and structuring",
+    "Reporting and documentation",
+    "English"
+   ],
+   "skill_gaps": [
+    "Google Sheets is a stated requirement and is not on his CV (he has Excel coursework, not Sheets)",
+    "No GA4 or CRM tool experience",
+    "No formal analyst job title"
+   ],
+   "risk_flags": [
+    "Sheets knowledge will be tested in the process",
+    "Requires 8am-12pm EST overlap, which is 3pm-7pm Cairo",
+    "US agency, no Egyptian employment benefits",
+    "Pay band starts at USD 800"
+   ],
+   "added_at": "2026-12-07T07:55:00Z"
+  },
+  {
+   "id": "job-2026-12-06-001",
+   "company": "Manara",
+   "title": "Technical Support Specialist (Egypt)",
+   "category": "Remote Customer Support",
+   "location": "Remote (Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": 40,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry-mid",
+   "description": "Main support contact for Egyptian learners and educators on a new Google-partnered program. Own chat, email and WhatsApp conversations, write help articles in English and Arabic, improve the chatbot, build HubSpot dashboards and workflows, support on-site coordinators. Full-time, 8 hours/day, flexible schedule that may split across mornings and evenings.",
+   "requirements": [
+    "Native Arabic, Modern Standard Arabic and Egyptian dialect",
+    "Excellent English",
+    "1+ years customer or technical support",
+    "Hands-on HubSpot (tickets, workflows, dashboards)",
+    "Support automation experience (chatbots, canned responses)",
+    "Help-center article writing",
+    "User activation or community management"
+   ],
+   "source_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
+   "official_company_url": "https://manara.breezy.hr/",
+   "application_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
+   "posted_date": "2026-11-26",
+   "deadline": "",
+   "last_verified": "2026-12-07",
+   "verification_status": "verified",
+   "verification_evidence": "Re-checked live on Manara's own Breezy HR careers page (manara.breezy.hr) on 7 Dec 2026; page still states Remote (Egypt), full-time, 8 hours/day. Posting date 26 Nov 2026. Salary not stated, so the pay floor is unchecked.",
+   "match_score": 68,
+   "match_reasons": [
+    "POSSIBLE MATCH, NEEDS REVIEW. Not a recommendation: score is below 70.",
+    "3+ years of chat and email support at Vodafone UK",
+    "Native Arabic and professional English",
+    "Remote and Egypt-based",
+    "Python and reporting skills help with dashboards and automation"
+   ],
+   "matching_skills": [
+    "Customer and technical support",
+    "Chat and email",
+    "Arabic and English",
+    "Escalation and issue reporting",
+    "Reporting"
+   ],
+   "skill_gaps": [
+    "No HubSpot experience on his CV",
+    "No chatbot setup or knowledge-base writing experience on his CV",
+    "No community management experience"
+   ],
+   "risk_flags": [
+    "Full-time 8 hours/day",
+    "Flexible split shifts, evenings possible",
+    "Salary not stated"
+   ],
+   "added_at": "2026-12-06T17:50:00Z"
+  }
+ ]
 }
