@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T07:55:00Z",
+ "generated_at": "2026-12-07T12:10:00Z",
  "generated_by": "Instinct",
- "notes": "Published by Instinct after a job search run. Jobs scored below 70 are possible matches that need review, not recommendations. Nothing has been submitted to any employer.",
+ "notes": "Verified means the listing is live on the employer's own page, checked on the date in last_verified. Match score is fit against Ehab's profile and is not a recommendation. Read fit_label, pay_status, paid_hours, required_overlap and limits_touched on each record: they separate what the official page proves from what is inferred or unknown. Nothing has been submitted to any employer.",
  "jobs": [
   {
    "id": "job-2026-12-07-001",
@@ -20,7 +20,7 @@
    "currency": "",
    "salary_period": "month",
    "seniority": "entry-mid",
-   "description": "Work-from-home customer care for a fintech client serving the Europe region. Handle inquiries by email, phone and chat through Zendesk, troubleshoot product and platform issues, own cases to resolution, escalate complex cases to L2 technical support, contribute to the knowledge base. Fixed 10:00-19:00 Cairo time shift, Saturday and Sunday off.",
+   "description": "Work-from-home customer care for a fintech client serving the Europe region. Handle inquiries by email, phone and chat through Zendesk, troubleshoot product and platform issues, own cases to resolution, escalate to L2 technical support, contribute to the knowledge base. Fixed 10:00-19:00 Cairo time shift, Saturday and Sunday off.",
    "requirements": [
     "English proficiency B2 or above",
     "1-3 years of customer support experience",
@@ -34,14 +34,28 @@
    "deadline": "",
    "last_verified": "2026-12-07",
    "verification_status": "verified",
-   "verification_evidence": "Live on Concentrix's own careers site (jobs.concentrix.com, requisition EG-5162) on 7 Dec 2026. Page states Work from Home, working hours 10:00-19:00 Cairo time, fixed shift, Saturday and Sunday off, 1-3 years customer support, English B2+. Salary not stated, so the pay floor is unchecked.",
-   "match_score": 84,
+   "verification_evidence": "Requisition EG-5162 is live on Concentrix's own careers site (jobs.concentrix.com), checked 7 Dec 2026. The page states Work from Home, 10:00-19:00 Cairo time, fixed shift, Saturday and Sunday off, 1-3 years customer support, English B2+, and fintech/payments/financial-software experience as a requirement. Salary is not stated.",
+   "match_score": 68,
+   "fit_label": "Needs review - fit blocked",
+   "official_page_proves": [
+    "The requisition is live on jobs.concentrix.com (EG-5162), checked 7 Dec 2026.",
+    "Work from home, Cairo, Egypt.",
+    "Working hours 10:00-19:00 Cairo time; fixed shift; Saturday and Sunday off.",
+    "Requirements: English B2+, 1-3 years customer support, experience within fintech, payments or financial software.",
+    "Salary is not stated on the posting."
+   ],
+   "paid_hours": "40 hours per week, fixed 10:00-19:00 Cairo, Saturday and Sunday off (stated).",
+   "required_overlap": "None stated; the shift is fixed to Cairo time.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "40 hours per week on a fixed 10:00-19:00 shift: he said he can do up to 6 hours a day with two days off, and separately that full-time remote is acceptable. Those statements conflict and are unresolved, so the schedule is not counted as a fit.",
+    "Fintech, payments or financial-software experience is a stated requirement and is not on his CV."
+   ],
    "match_reasons": [
-    "STRONG MATCH.",
-    "3.5 years of UK customer support at Vodafone (voice and chat) against 1-3 years required",
-    "Schedule fits his limits exactly: fixed 10:00-19:00, Saturday and Sunday off, no 12-hour shifts",
-    "Work from home in Cairo, no commute",
-    "Zendesk case work, escalation to L2 and knowledge-base contributions match his daily work at Vodafone"
+    "NEEDS REVIEW - FIT BLOCKED. Not a recommendation until he settles the hours question.",
+    "3.5 years of UK customer support at Vodafone against the 1-3 years required",
+    "Zendesk case work, escalation to L2 and knowledge-base contribution match his daily work",
+    "Work from home in Cairo with Saturday and Sunday off"
    ],
    "matching_skills": [
     "Customer support by phone, chat and email",
@@ -51,15 +65,16 @@
     "English and Arabic"
    ],
    "skill_gaps": [
-    "No fintech or payments employer on his CV (Vodafone billing is adjacent, not fintech)",
+    "Fintech, payments or financial-software experience is a stated requirement and is not on his CV (Vodafone billing is adjacent, not fintech)",
     "No Zendesk experience on his CV"
    ],
    "risk_flags": [
+    "40 hours per week, fixed 10:00-19:00, which conflicts with his 6-hour-day statement until he decides",
+    "Fintech experience is a requirement, not a plus",
     "Salary not stated",
-    "Contact-centre role with productivity and quality metrics",
-    "Fintech experience is listed as a requirement, not a plus"
+    "Contact-centre role with productivity and quality metrics"
    ],
-   "added_at": "2026-12-07T07:55:00Z"
+   "added_at": "2026-12-07T12:10:00Z"
   },
   {
    "id": "job-2026-12-07-002",
@@ -72,12 +87,12 @@
     "Egypt"
    ],
    "employment_type": "full-time contractor",
-   "weekly_hours": 40,
-   "salary": 25000,
-   "currency": "EUR",
-   "salary_period": "year",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
    "seniority": "entry",
-   "description": "Broad operations role at a B2B SaaS stories platform, advertised at more than one level including a junior tier. Work spans product operations (setting up and supporting the software across clients, standing up proof-of-concepts, front-line client support), hiring support, running model evaluations for the AI stack, and owning SaaS and cloud cost. Up to EUR 25,000 per year on a full-time contractor contract.",
+   "description": "Broad operations role at a B2B SaaS stories platform, advertised at more than one level including a junior tier. Work spans product operations (setting up and supporting the software across clients, standing up proof-of-concepts, front-line client support), hiring support, running model evaluations for the AI stack, and owning SaaS and cloud cost. The posting advertises pay as up to EUR 25,000 per year on a full-time contractor contract.",
    "requirements": [
     "A doer who owns ambiguity and ships",
     "Comfortable talking to developers, reading billing dashboards and taking client calls",
@@ -91,14 +106,30 @@
    "deadline": "",
    "last_verified": "2026-12-07",
    "verification_status": "verified",
-   "verification_evidence": "Live on Storyteller's own JazzHR careers page (storyteller.applytojob.com) on 7 Dec 2026. Page states Remote, Full Time, Entry Level, up to EUR 25,000 per year on a full-time contractor contract, fully remote working anywhere in Egypt.",
+   "verification_evidence": "Live on Storyteller's own JazzHR careers page (storyteller.applytojob.com), checked 7 Dec 2026. The page states Remote, Full Time, Entry Level, fully remote working anywhere in Egypt, on a full-time contractor contract with pay advertised as 'up to EUR 25,000 per year'. Total weekly hours are not stated.",
    "match_score": 76,
+   "fit_label": "Strong on role; pay and hours unconfirmed",
+   "official_page_proves": [
+    "The posting is live on storyteller.applytojob.com, checked 7 Dec 2026.",
+    "Remote, full time, entry level, fully remote working anywhere in Egypt.",
+    "Full-time contractor contract.",
+    "Pay advertised as 'up to EUR 25,000 per year', a ceiling rather than a stated offer.",
+    "Total weekly hours and timezone overlap are not stated."
+   ],
+   "paid_hours": "Full time on a contractor contract; total weekly hours are not stated.",
+   "required_overlap": "Not stated.",
+   "pay_status": "Unconfirmed. The posting gives 'up to EUR 25,000 per year', which is a ceiling, not an offer; the junior-level figure may be lower and no number is confirmed.",
+   "limits_touched": [
+    "Full-time is stated but the weekly hours are not, so his 6-hour-day question cannot be answered from the posting.",
+    "Pay is a ceiling, so the 5,000 EGP monthly floor cannot be confirmed from it.",
+    "Contractor contract, so no local employment benefits."
+   ],
    "match_reasons": [
-    "STRONG MATCH.",
+    "STRONG ON ROLE.",
     "Priority-1 operations role with a junior tier explicitly open",
-    "Remote anywhere in Egypt, full-time contractor",
-    "Pay ceiling of EUR 25,000/year is far above the 5,000 EGP monthly floor",
-    "His support queue ownership, escalation work and Python automation map onto product operations and front-line client support"
+    "Remote anywhere in Egypt",
+    "Support queue ownership, escalation work and Python automation map onto product operations and client support",
+    "Pay is advertised only as a ceiling of EUR 25,000 per year, so treat it as unconfirmed"
    ],
    "matching_skills": [
     "Support operations and queue ownership",
@@ -114,11 +145,11 @@
     "No formal AI model evaluation experience"
    ],
    "risk_flags": [
-    "Working hours and time-zone overlap are not stated",
-    "Contractor contract, so no local employment benefits",
-    "Pay is stated as 'up to' EUR 25,000; the junior offer may be lower"
+    "Pay is 'up to' EUR 25,000: a ceiling, not an offer",
+    "Working hours and timezone overlap not stated",
+    "Contractor contract, no local employment benefits"
    ],
-   "added_at": "2026-12-07T07:55:00Z"
+   "added_at": "2026-12-07T12:10:00Z"
   },
   {
    "id": "job-2026-12-07-003",
@@ -130,13 +161,13 @@
    "eligible_countries": [
     "Egypt"
    ],
-   "employment_type": "full-time",
-   "weekly_hours": 40,
+   "employment_type": "not stated",
+   "weekly_hours": null,
    "salary": null,
    "currency": "",
    "salary_period": "month",
    "seniority": "entry",
-   "description": "Support role at a MENA edtech platform. Answer inbound calls and respond to inquiries across social channels, resolve complaints, follow up on open issues, hit CSAT and response-time targets, and feed recurring issues back to the team. The posting states this is a remote opportunity; shifts include evenings, weekends and holidays.",
+   "description": "Support role at a MENA edtech platform. Answer inbound calls and respond to inquiries across social channels, resolve complaints, follow up on open issues, hit CSAT and response-time targets, and feed recurring issues back to the team. The posting states this is a remote opportunity and asks for shift flexibility including evenings, weekends and holidays. Neither total hours nor salary is stated.",
    "requirements": [
     "0-2 years of customer service experience",
     "Excellent Arabic and English, written and verbal",
@@ -152,14 +183,33 @@
    "deadline": "",
    "last_verified": "2026-12-07",
    "verification_status": "verified",
-   "verification_evidence": "Live on Abwaab's own FreshTeam careers page on 7 Dec 2026. Page states Customer Support Specialist - Egypt, Cairo, 'this is a remote opportunity', 0-2 years experience, shift flexibility including evenings, weekends and holidays. Salary not stated, so the pay floor is unchecked.",
-   "match_score": 80,
+   "verification_evidence": "Live on Abwaab's own FreshTeam careers page, checked 7 Dec 2026. The page states Customer Support Specialist - Egypt, Cairo, 'this is a remote opportunity', 0-2 years experience, Arabic and English, shift flexibility including evenings, weekends and holidays, Zendesk desirable, own laptop required, CV submitted through a linked Google Form. Employment type, weekly hours and salary are not stated.",
+   "match_score": 76,
+   "fit_label": "Strong on role; hours and pay unstated",
+   "official_page_proves": [
+    "The posting is live on abwaab.freshteam.com, checked 7 Dec 2026.",
+    "Cairo, Egypt, described as a remote opportunity.",
+    "0-2 years of customer service experience; excellent Arabic and English.",
+    "Shift flexibility including evenings, weekends and holidays.",
+    "Employment type, weekly hours and salary are not stated.",
+    "The CV is submitted through a linked Google Form rather than the ATS."
+   ],
+   "paid_hours": "Not stated. The posting asks for shift flexibility including evenings, weekends and holidays.",
+   "required_overlap": "Not stated.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Shift work including evenings, weekends and holidays touches his two-days-off limit.",
+    "Total hours are not stated, so the 6-hour-day question cannot be answered from the posting.",
+    "Pay is not stated.",
+    "He would need to use his own laptop.",
+    "The CV goes through a Google Form, not the ATS."
+   ],
    "match_reasons": [
-    "STRONG MATCH.",
+    "STRONG ON ROLE.",
     "Same work he already did: inbound calls, chat, complaint resolution and metrics",
     "Arabic and English, remote in Egypt",
     "0-2 years required, so he is above the bar rather than below it",
-    "Mentoring four new hires fits their quality and coaching expectations"
+    "Hours and pay are not stated on the posting, so neither is counted as fitting"
    ],
    "matching_skills": [
     "Inbound calls and chat support",
@@ -175,11 +225,12 @@
    ],
    "risk_flags": [
     "Shift work including evenings, weekends and holidays",
+    "Total weekly hours not stated",
     "Salary not stated",
     "Requires his own laptop",
-    "The posting asks for the CV through a linked Google Form rather than the ATS"
+    "CV submitted through a linked Google Form"
    ],
-   "added_at": "2026-12-07T07:55:00Z"
+   "added_at": "2026-12-07T12:10:00Z"
   },
   {
    "id": "job-2026-12-07-004",
@@ -192,12 +243,12 @@
     "Egypt"
    ],
    "employment_type": "full-time",
-   "weekly_hours": 40,
+   "weekly_hours": null,
    "salary": 800,
    "currency": "USD",
    "salary_period": "month",
    "seniority": "entry",
-   "description": "Entry-level web analytics role at a US A/B testing agency: study client website data and build reports in Google Sheets and analytics tools, detect data anomalies and find root causes, gather reporting requirements from project managers, maintain a database of reports, and spot A/B test opportunities. Pay range USD 800-1,200 per month. Flexible hours with a required 8am-12pm EST overlap.",
+   "description": "Entry-level web analytics role at a US A/B testing agency: study client website data and build reports in Google Sheets and analytics tools, detect data anomalies and find root causes, gather reporting requirements from project managers, maintain a database of reports, and spot A/B test opportunities. Full time, with a required daily overlap of 8:00-12:00 EST (15:00-19:00 Cairo). Pay is stated as USD 800-1,200 per month.",
    "requirements": [
     "Strong working knowledge of Google Sheets",
     "Fluent spoken and written English",
@@ -213,15 +264,30 @@
    "deadline": "",
    "last_verified": "2026-12-07",
    "verification_status": "verified",
-   "verification_evidence": "Live on Spiralyze's own Pinpoint careers page (spiralyze.pinpointhq.com) on 7 Dec 2026. Page states Remote (Cairo), fully remote, full time, USD 800-1,200 per month, flexible hours with a required 8am-12pm EST overlap.",
-   "match_score": 74,
+   "verification_evidence": "Live on Spiralyze's own Pinpoint careers page (spiralyze.pinpointhq.com), checked 7 Dec 2026. The page states Remote (Cairo), fully remote, Full Time, pay USD 800-1,200 per month, flexible hours with a required overlap of 8am-12pm EST, and Google Sheets as a requirement.",
+   "match_score": 70,
+   "fit_label": "Strong on role; Sheets gap and a fixed daily EST overlap",
+   "official_page_proves": [
+    "The posting is live on spiralyze.pinpointhq.com, checked 7 Dec 2026.",
+    "Remote (Cairo), fully remote, full time.",
+    "Pay stated as USD 800-1,200 per month.",
+    "A required daily overlap of 8:00-12:00 EST (15:00-19:00 Cairo); the rest of the hours are flexible.",
+    "Google Sheets is a stated requirement.",
+    "Total weekly hours are not stated."
+   ],
+   "paid_hours": "Full time; total weekly hours are not stated on the posting.",
+   "required_overlap": "A required 4-hour daily overlap, 8:00-12:00 EST, which is 15:00-19:00 Cairo. That is the overlap window, not the length of the working day.",
+   "pay_status": "Stated as a range of USD 800-1,200 per month; the lower bound is recorded in the salary field.",
+   "limits_touched": [
+    "Full time plus a mandatory 4-hour daily overlap; the total-hours question is still open.",
+    "Google Sheets is a stated requirement and is not on his CV."
+   ],
    "match_reasons": [
-    "STRONG MATCH.",
+    "STRONG ON ROLE.",
     "Entry-level analytics role that fits his move from support into data work",
     "Python, Pandas, scraping and reporting tools are on his CV",
     "He already did analysis at Vodafone: found repeat-billing patterns and cut repeat contacts by 18%",
-    "Fully remote in Cairo; the required EST overlap is 3pm-7pm Cairo",
-    "USD 800-1,200 per month is far above the 5,000 EGP floor"
+    "Pay is stated: USD 800-1,200 per month"
    ],
    "matching_skills": [
     "Data analysis and reporting",
@@ -232,17 +298,17 @@
     "English"
    ],
    "skill_gaps": [
-    "Google Sheets is a stated requirement and is not on his CV (he has Excel coursework, not Sheets)",
+    "Google Sheets is a stated requirement and is not on his CV",
     "No GA4 or CRM tool experience",
     "No formal analyst job title"
    ],
    "risk_flags": [
-    "Sheets knowledge will be tested in the process",
-    "Requires 8am-12pm EST overlap, which is 3pm-7pm Cairo",
+    "Full time plus a required 4-hour daily overlap, 8am-12pm EST (3pm-7pm Cairo)",
+    "Google Sheets will be tested in the process",
     "US agency, no Egyptian employment benefits",
     "Pay band starts at USD 800"
    ],
-   "added_at": "2026-12-07T07:55:00Z"
+   "added_at": "2026-12-07T12:10:00Z"
   },
   {
    "id": "job-2026-12-06-001",
@@ -277,8 +343,23 @@
    "deadline": "",
    "last_verified": "2026-12-07",
    "verification_status": "verified",
-   "verification_evidence": "Re-checked live on Manara's own Breezy HR careers page (manara.breezy.hr) on 7 Dec 2026; page still states Remote (Egypt), full-time, 8 hours/day. Posting date 26 Nov 2026. Salary not stated, so the pay floor is unchecked.",
+   "verification_evidence": "Re-checked live on Manara's own Breezy HR careers page (manara.breezy.hr) on 7 Dec 2026; the page still states Remote (Egypt), full-time, 8 hours/day, with a schedule that may split across mornings and evenings. Salary is not stated.",
    "match_score": 68,
+   "fit_label": "Possible match - needs review",
+   "official_page_proves": [
+    "The posting is live on manara.breezy.hr, re-checked 7 Dec 2026.",
+    "Remote (Egypt), full-time, 8 hours per day.",
+    "The schedule may split across mornings and evenings.",
+    "Salary is not stated."
+   ],
+   "paid_hours": "40 hours per week, 8 hours per day (stated).",
+   "required_overlap": "None stated; the schedule may split across mornings and evenings.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "8 hours per day full-time raises the same unresolved hours question as the other full-time roles.",
+    "The split morning/evening schedule touches his two-days-off limit.",
+    "Pay is not stated."
+   ],
    "match_reasons": [
     "POSSIBLE MATCH, NEEDS REVIEW. Not a recommendation: score is below 70.",
     "3+ years of chat and email support at Vodafone UK",
@@ -300,7 +381,7 @@
    ],
    "risk_flags": [
     "Full-time 8 hours/day",
-    "Flexible split shifts, evenings possible",
+    "Split morning and evening schedule",
     "Salary not stated"
    ],
    "added_at": "2026-12-06T17:50:00Z"
