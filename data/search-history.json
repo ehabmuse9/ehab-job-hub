@@ -20,6 +20,28 @@
     "job-2026-12-06-001"
    ],
    "notes": "Searched ATS boards directly (Greenhouse, Ashby, Workable, Breezy, Recruitee, Pinpoint, Lever, SmartRecruiters, JazzHR, FreshTeam). Four new verified roles at 70+ with tailored CVs. Rejected for 12-hour or 2-2 shift patterns, 3+ years experience requirements, US-only or LatAm-only hiring, on-site or hybrid work, or aggregator-only listings with no official page. Finch Care part-time support role left pending: country eligibility still unstated."
+  },
+  {
+   "run_id": "run-2026-12-08",
+   "date": "2026-12-08",
+   "started_at": "2026-12-08T06:55:00Z",
+   "finished_at": "2026-12-08T07:55:00Z",
+   "candidates_reviewed": 18,
+   "verified": 7,
+   "newly_published": 2,
+   "rejected_or_skipped": 16,
+   "published_job_ids": [
+    "job-2026-12-08-001",
+    "job-2026-12-08-002"
+   ],
+   "rechecked_job_ids": [
+    "job-2026-12-07-001",
+    "job-2026-12-07-002",
+    "job-2026-12-07-003",
+    "job-2026-12-07-004",
+    "job-2026-12-06-001"
+   ],
+   "notes": "All five published postings re-checked live and still open. Two new verified roles added: TSMG Team Coordinator (Lever, remote Egypt, 72) and ErthDev Operations Coordinator (own careers page, part-time remote Egypt, 69). Rejected: Whitecollars part-time Project & Ops Assistant (3+ years industrial project management), Pavago Operations Coordinator (full-time US hours, Egypt not eligible), LyRise part-time SDR (job-board only, commission-heavy, market hours unconfirmed), inDrive Egypt support (official posting not reachable, Cairo office likely), plus aggregator-only listings. Hours question (6h/day vs full-time) still unanswered."
   }
  ]
 }
