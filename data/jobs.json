@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T06:35:00Z",
+ "generated_at": "2026-12-09T07:45:00Z",
  "generated_by": "Instinct",
  "notes": "Published by Instinct after a job search run. Jobs scoring below 70 are possible matches that need review, not recommendations. Removed on 9 Dec 2026 because the postings closed: Concentrix EG-5162 (page reads Job not found), Storyteller Operations Generalist (HTTP 410), Abwaab Customer Support Specialist (careers board no longer resolves). Their tailored CVs remain in Drive.",
  "jobs": [
@@ -34,7 +34,7 @@
    "application_url": "https://spiralyze.pinpointhq.com/en/postings/7e3576e5-4946-4268-b50d-562432278c3f",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-08",
+   "last_verified": "2026-12-09",
    "verification_status": "verified",
    "verification_evidence": "Live on Spiralyze's own Pinpoint careers page (spiralyze.pinpointhq.com), re-checked live 8 Dec 2026. The page states Remote (Cairo), fully remote, Full Time, pay USD 800-1,200 per month, flexible hours with a required overlap of 8am-12pm EST, and Google Sheets as a requirement.",
    "match_score": 70,
@@ -113,7 +113,7 @@
    "application_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
    "posted_date": "2026-11-26",
    "deadline": "",
-   "last_verified": "2026-12-08",
+   "last_verified": "2026-12-09",
    "verification_status": "verified",
    "verification_evidence": "Re-checked live on Manara's own Breezy HR careers page (manara.breezy.hr) on 7 Dec 2026; the page still states Remote (Egypt), full-time, 8 hours/day, with a schedule that may split across mornings and evenings. Salary is not stated.",
    "match_score": 68,
@@ -188,7 +188,7 @@
    "application_url": "https://jobs.lever.co/tsmg/b5809f05-3fb5-4328-8001-1eff63dc2242",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-08",
+   "last_verified": "2026-12-09",
    "verification_status": "verified",
    "verification_evidence": "Live on TSMG's own Lever board (jobs.lever.co/tsmg) on 8 Dec 2026. The page states Remote in Egypt, department AI/ML Data Collection, and lists coordination, onboarding, scheduling and logistics duties. Employment type, hours, pay and project duration are not stated.",
    "match_score": 72,
@@ -267,7 +267,7 @@
    "application_url": "https://www.erthdev.com/en/careers/operations-coordinator",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-08",
+   "last_verified": "2026-12-09",
    "verification_status": "verified",
    "verification_evidence": "Live on ErthDev's own careers page (erthdev.com/en/careers/operations-coordinator) on 8 Dec 2026. The page states Egypt, fully remote, part-time, flexible hours with collaboration overlap, and lists benefits including paid annual and sick leave, performance bonuses, medical insurance and equipment support. Pay is not stated.",
    "match_score": 69,
@@ -312,6 +312,85 @@
     "Six-stage hiring process including an operations scenario"
    ],
    "added_at": "2026-12-08T07:52:00Z"
+  },
+  {
+   "id": "job-2026-12-09-001",
+   "company": "Preply",
+   "title": "Customer Care Specialist (Egypt)",
+   "category": "Remote Customer Support",
+   "location": "Remote (Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry-mid",
+   "description": "Written-only customer care for a global language-learning platform: chats, emails and social, no calls. Resolve customer issues, flag problem areas to the owning team, track user feedback and work with product on recurring issues. Support runs 24/7 on a monthly rotating schedule of 9-hour shifts with at least 11 hours between them.",
+   "requirements": [
+    "Previous experience providing support through live chats",
+    "Fluency in English",
+    "Strong technical and analytical skills",
+    "Outstanding written communication",
+    "Computer with i5 or i7 processor, 16GB RAM, 256GB SSD",
+    "Internet connection of at least 30 Mbps"
+   ],
+   "source_url": "https://jobs.ashbyhq.com/preply/b0440c0a-b87c-4801-976d-1db7c5825999",
+   "official_company_url": "https://jobs.ashbyhq.com/preply",
+   "application_url": "https://jobs.ashbyhq.com/preply/b0440c0a-b87c-4801-976d-1db7c5825999",
+   "posted_date": "2026-12-08",
+   "deadline": "",
+   "last_verified": "2026-12-09",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Preply's own Ashby board (jobs.ashbyhq.com/preply) on 9 Dec 2026, published 8 Dec 2026. The page states Egypt, remote, full-time, customer care, written channels only (no calls), a monthly rotating schedule of 9-hour shifts with at least 11 hours between them, and hardware and internet minimums. Salary is not stated.",
+   "match_score": 84,
+   "fit_label": "Strong match - shifts and equipment to confirm",
+   "official_page_proves": [
+    "The posting is live on jobs.ashbyhq.com/preply, checked 9 Dec 2026, published 8 Dec 2026.",
+    "Location Egypt, remote, full-time, department Customer Care.",
+    "No calls: written support through chats, emails and social only.",
+    "Monthly rotating schedule of 9-hour shifts, at least 11 hours between shifts; support runs 24/7.",
+    "Requires previous live-chat support experience, fluent English, and a computer with i5/i7, 16GB RAM, 256GB SSD and internet of at least 30 Mbps.",
+    "Salary is not stated on the posting."
+   ],
+   "paid_hours": "Full-time. Monthly rotating schedule of 9-hour shifts with at least 11 hours between them; support runs 24/7 so nights and weekends are in the rotation.",
+   "required_overlap": "None stated; the schedule rotates monthly across a 24/7 operation.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Rotating 24/7 shifts of 9 hours, including nights: he rejected 12-hour shifts and 2-2 patterns, and this is neither, but the night rotation is a real cost he has not been asked about.",
+    "Hardware minimums (i5/i7, 16GB RAM, 256GB SSD) and 30 Mbps internet are his to confirm; I have not verified his machine.",
+    "Full-time, which he has now said is fine.",
+    "Salary unstated."
+   ],
+   "match_reasons": [
+    "STRONG MATCH. The work is exactly what he did at Vodafone: 3-5 concurrent written chats, 50+ inquiries a day, 95%+ QA.",
+    "No calls at all, which suits the written support he moved into at Vodafone",
+    "Live-chat support experience is the one hard requirement and he has three and a half years of it",
+    "Fully remote from Egypt at a large international company, which pays above the Egyptian market"
+   ],
+   "matching_skills": [
+    "Live chat and email support",
+    "3-5 concurrent conversations",
+    "Written English",
+    "Escalation with context",
+    "QA and SLA compliance",
+    "Help content and SOP writing",
+    "Arabic"
+   ],
+   "skill_gaps": [
+    "No experience with Preply's own tooling",
+    "Hardware and internet spec not yet checked against his setup"
+   ],
+   "risk_flags": [
+    "Rotating 24/7 schedule including night shifts",
+    "Equipment minimums could rule him out if his laptop is below spec",
+    "Salary not stated",
+    "Strong KPI environment"
+   ],
+   "added_at": "2026-12-09T07:45:00Z"
   }
  ]
 }
