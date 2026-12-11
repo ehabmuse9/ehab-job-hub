@@ -88,6 +88,31 @@
     "job-2026-12-08-002"
    ],
    "notes": "All five earlier postings re-checked live and still open; none removed. Six new verified leads: JustMarkets 82, Platinumlist 76, Soum CX Escalation 74, respond.io 71, AspenView Language Data Analyst 68 (8-month contract), and a Business Analyst role on a Greenhouse board that names Indeed but uses the board token utt, published as a possible match with that caveat. Rejected for hybrid or on-site work (Farfetch, Bosta, Aleph, Dsquares, T63, invygo, Arcsen, ZainTECH), UK-only or Ukraine-only locations (Transficc, Solidgate), a closed posting (Cytora, almentor), a freight-forwarding-only role (Yassir, hourly freelancer), or requirements well beyond his experience (RemoFirst BI Analyst, Pavago Data Analyst, Mrsool Performance Analyst all want 3+ years of SQL and BI)."
+  },
+  {
+   "run_id": "run-2026-12-11",
+   "date": "2026-12-11",
+   "started_at": "2026-12-11T07:46:00Z",
+   "finished_at": "2026-12-11T07:50:00Z",
+   "candidates_reviewed": 12,
+   "verified": 0,
+   "newly_published": 0,
+   "rejected_or_skipped": 12,
+   "published_job_ids": [],
+   "rechecked_job_ids": [
+    "job-2026-12-07-004",
+    "job-2026-12-06-001",
+    "job-2026-12-08-001",
+    "job-2026-12-08-002",
+    "job-2026-12-09-001",
+    "job-2026-12-10-001",
+    "job-2026-12-10-002",
+    "job-2026-12-10-003",
+    "job-2026-12-10-004",
+    "job-2026-12-10-005",
+    "job-2026-12-10-006"
+   ],
+   "notes": "All eleven published postings re-checked on their employer pages and still open. No new role cleared verification. Rejected: Wahed Operations Analyst (3+ years banking and middle-office operations, reconciliations and accounting entries); Binance Customer Support Arabic/English (requisition is Jordan-only, Egypt not listed); Soum Commercial Analyst (cars pricing and inventory analytics, automotive domain); Muller's Solutions BMC Helix Support Analyst (hybrid, not remote); 99brightminds L1/L2 Technical Support Officer (remote Egypt but wants a CS/IT degree, IT helpdesk experience and fixed Australian-hours shifts, scored 51); Hire Hangar Client Implementation & Operations Analyst (US hours, BPO implementation experience, scored 64) and Client Success & CRM Operations Specialist (scored 54); The Job Portal Junior AI & Automation Specialist (only a Workable aggregator view page, the employer ATS job page does not resolve, so unverified); Alignerr E-commerce Data Analyst (aggregator listing only); Agoda Cairo roles (Spanish/Russian language requirements); Commvault Technical Specialist Associate (European language requirement)."
   }
  ]
 }
