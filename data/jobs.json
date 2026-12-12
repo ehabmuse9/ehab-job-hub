@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T07:48:00Z",
+ "generated_at": "2026-12-12T07:47:00Z",
  "generated_by": "Instinct",
- "notes": "Published by Instinct after the 11 Dec 2026 job search run. All eleven postings below were re-checked live today and are still open; none removed. Applications submitted so far: ErthDev, TSMG, Spiralyze, Manara, Preply (9 Dec), Platinumlist, Soum CX Escalation, respond.io, AspenView (10 Dec). JustMarkets was dropped by Ehab's decision because of its 12-hour 2/2 night-shift pattern. The Business Analyst (CST) listing still has an unconfirmed employer. No new role cleared verification today, so the list is unchanged apart from fresh verification dates.",
+ "notes": "Published by Instinct after the 12 Dec 2026 job search run. All eleven earlier postings were re-checked live today and are still open. Two new verified roles added: Pavago Customer Service Representative (73, strong on the work, but U.S. hours and Egypt eligibility unstated) and Gilbert Pharmaceuticals Administrative Coordinator (64, remote Egypt, U.S. Eastern hours, healthcare billing gap). Applications submitted so far: ErthDev, TSMG, Spiralyze, Manara, Preply (9 Dec), Platinumlist, Soum CX Escalation, respond.io, AspenView (10 Dec). JustMarkets was dropped by Ehab's decision. The Business Analyst (CST) listing still has an unconfirmed employer.",
  "jobs": [
   {
    "id": "job-2026-12-07-004",
@@ -34,7 +34,7 @@
    "application_url": "https://spiralyze.pinpointhq.com/en/postings/7e3576e5-4946-4268-b50d-562432278c3f",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "verified",
    "verification_evidence": "Live on Spiralyze's own Pinpoint careers page (spiralyze.pinpointhq.com), re-checked live 8 Dec 2026. The page states Remote (Cairo), fully remote, Full Time, pay USD 800-1,200 per month, flexible hours with a required overlap of 8am-12pm EST, and Google Sheets as a requirement. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
    "match_score": 70,
@@ -113,7 +113,7 @@
    "application_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
    "posted_date": "2026-11-26",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "verified",
    "verification_evidence": "Re-checked live on Manara's own Breezy HR careers page (manara.breezy.hr) on 7 Dec 2026; the page still states Remote (Egypt), full-time, 8 hours/day, with a schedule that may split across mornings and evenings. Salary is not stated. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
    "match_score": 68,
@@ -188,7 +188,7 @@
    "application_url": "https://jobs.lever.co/tsmg/b5809f05-3fb5-4328-8001-1eff63dc2242",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "verified",
    "verification_evidence": "Live on TSMG's own Lever board (jobs.lever.co/tsmg) on 8 Dec 2026. The page states Remote in Egypt, department AI/ML Data Collection, and lists coordination, onboarding, scheduling and logistics duties. Employment type, hours, pay and project duration are not stated. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
    "match_score": 72,
@@ -267,7 +267,7 @@
    "application_url": "https://www.erthdev.com/en/careers/operations-coordinator",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "verified",
    "verification_evidence": "Live on ErthDev's own careers page (erthdev.com/en/careers/operations-coordinator) on 8 Dec 2026. The page states Egypt, fully remote, part-time, flexible hours with collaboration overlap, and lists benefits including paid annual and sick leave, performance bonuses, medical insurance and equipment support. Pay is not stated. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
    "match_score": 69,
@@ -343,7 +343,7 @@
    "application_url": "https://jobs.ashbyhq.com/preply/b0440c0a-b87c-4801-976d-1db7c5825999",
    "posted_date": "2026-12-08",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "verified",
    "verification_evidence": "Live on Preply's own Ashby board (jobs.ashbyhq.com/preply) on 9 Dec 2026, published 8 Dec 2026. The page states Egypt, remote, full-time, customer care, written channels only (no calls), a monthly rotating schedule of 9-hour shifts with at least 11 hours between them, and hardware and internet minimums. Salary is not stated. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
    "match_score": 84,
@@ -422,7 +422,7 @@
    "application_url": "https://job-boards.greenhouse.io/justmarkets/jobs/4240916101",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "verified",
    "verification_evidence": "Live on JustMarkets' own Greenhouse board (job-boards.greenhouse.io/justmarkets) on 10 Dec 2026. The page states the role covers MENA and Arabic-speaking clients, channels are chats, emails and phone calls, and lists the laptop and internet requirements. Salary is not stated.",
    "match_score": 82,
@@ -496,7 +496,7 @@
    "application_url": "https://apply.workable.com/platinum-list/j/9BFA94D75D/",
    "posted_date": "2026-11-09",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "verified",
    "verification_evidence": "Live on Platinumlist's own Workable board on 10 Dec 2026, posted 9 Nov 2026. The posting states Egypt (Remote), full-time, customer support, native Arabic with fluent English, minimum 2 years customer service, and multi-channel work including calls, email, WhatsApp, social media and Intercom. Salary is not stated.",
    "match_score": 76,
@@ -570,7 +570,7 @@
    "application_url": "https://jobs.lever.co/soum/80134549-dcd6-4878-b96f-bc0414ce2862",
    "posted_date": "2026-07-21",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "verified",
    "verification_evidence": "Live on Soum's own Lever board (jobs.lever.co/soum) on 10 Dec 2026, posted 21 Jul 2026. The posting lists Remote and Cairo as locations, full-time, rotational shifts including weekends, and describes Tier 1 ticket ownership with refund and payment reversal authority. Salary is not stated.",
    "match_score": 74,
@@ -640,7 +640,7 @@
    "application_url": "https://respond-io.breezy.hr/p/042f2069a059-technical-customer-support-emea",
    "posted_date": "2025-10-15",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "verified",
    "verification_evidence": "Live on respond.io's own Breezy board on 10 Dec 2026. The page names the role Technical Customer Support (EMEA - Arabic Speaker), marks it remote, and the structured data lists Egypt as an eligible applicant country. The posting date shown is 15 Oct 2025, so it is a long-running requisition. Salary is not stated.",
    "match_score": 71,
@@ -713,7 +713,7 @@
    "application_url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4389817009",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "verified",
    "verification_evidence": "Live on AspenView Technology Partners' own Greenhouse board on 10 Dec 2026. The page states Egypt, Jordan and UAE, fully remote, full-time 40 hours a week, a contract engagement of up to 8 months, BYOD, and Arabic language analysis work on multilingual classifiers. Salary is not stated.",
    "match_score": 68,
@@ -784,7 +784,7 @@
    "application_url": "https://job-boards.greenhouse.io/utt/jobs/4517773009",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-11",
+   "last_verified": "2026-12-12",
    "verification_status": "cross-checked",
    "verification_evidence": "Live on the Greenhouse board with token 'utt' on 10 Dec 2026; the page header names Indeed and the role, Cairo Egypt, fully remote, full-time, department Operations. Because the board token and the named employer differ, who the actual employing entity is should be confirmed before applying. Salary is not stated.",
    "match_score": 68,
@@ -827,6 +827,156 @@
     "Salary not stated"
    ],
    "added_at": "2026-12-10T07:47:00Z"
+  },
+  {
+   "id": "job-2026-12-12-001",
+   "company": "Pavago",
+   "title": "Customer Service Representative (High-Volume Support, Zendesk & Live Chat)",
+   "category": "Customer Support",
+   "location": "Remote (U.S. business hours)",
+   "remote_type": "remote",
+   "eligible_countries": [],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "junior",
+   "description": "High-volume inbound customer support for a U.S. client: 50 to 100+ tickets a day across chat, email and other channels, using Zendesk and live chat, with quality and speed targets.",
+   "requirements": [
+    "High-volume support experience (50-100+ tickets/day)",
+    "Zendesk and live chat",
+    "Clear written English",
+    "Flexibility for evenings and weekends",
+    "U.S. client business hours"
+   ],
+   "source_url": "https://apply.workable.com/pavago/j/F60E5C4A5B/",
+   "official_company_url": "https://apply.workable.com/pavago/",
+   "application_url": "https://apply.workable.com/pavago/j/F60E5C4A5B/",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-12",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Pavago's own Workable board on 12 Dec 2026, titled Customer Service Representative, full-time, remote, U.S. client business hours. The posting does not state which countries are eligible and does not state pay.",
+   "match_score": 73,
+   "fit_label": "Strong match on the work, with two things to settle before applying (U.S. hours, country eligibility)",
+   "official_page_proves": [
+    "Live on apply.workable.com/pavago, checked 12 Dec 2026.",
+    "Full-time, remote, U.S. client business hours with evening and weekend flexibility.",
+    "Explicitly a high-volume role: 50-100+ tickets a day across multiple channels.",
+    "Zendesk and live chat are the named tools.",
+    "Country eligibility and salary are not stated."
+   ],
+   "paid_hours": "Full-time on U.S. client business hours, which in Cairo means roughly 4pm to 1am.",
+   "required_overlap": "U.S. client business hours, with flexibility for evenings and weekends.",
+   "pay_status": "Not stated on the posting. No pay-floor check possible from an unstated figure.",
+   "limits_touched": [
+    "U.S. business hours land in his evening and night, beyond the 3-7pm Cairo overlap he offered.",
+    "Country eligibility is not stated; Egypt is not named.",
+    "Salary not stated."
+   ],
+   "risk_flags": [
+    "U.S. hours",
+    "Egypt eligibility not stated",
+    "Salary not stated",
+    "Zendesk experience not on his CV"
+   ],
+   "match_reasons": [
+    "He already handles 50+ contacts a day with 95%+ QA compliance",
+    "Chat and email are his daily channels, including 3-5 concurrent conversations",
+    "High-volume queue work is exactly what he did at Vodafone",
+    "Fully remote"
+   ],
+   "matching_skills": [
+    "High-volume support",
+    "Live chat and email",
+    "Concurrent conversations",
+    "CRM and ticketing",
+    "Complaint resolution",
+    "QA compliance"
+   ],
+   "skill_gaps": [
+    "Zendesk specifically (he used Vodafone's CRM)",
+    "No named experience with U.S. customers"
+   ],
+   "added_at": "2026-12-12T07:47:00Z"
+  },
+  {
+   "id": "job-2026-12-12-002",
+   "company": "Gilbert Pharmaceuticals",
+   "title": "Administrative Coordinator (Remote, Egypt)",
+   "category": "Operations / Administration",
+   "location": "Remote (Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "junior",
+   "description": "Administrative coordinator for a group of compounding pharmacies: billing and accounts-receivable follow-up, patient and prescriber communication by phone, email, chat and portal, order tracking through compounding and shipping, records and compliance documentation, and licence renewal calendars.",
+   "requirements": [
+    "2+ years in healthcare administration, medical or pharmacy billing, or client services",
+    "Strong organisation and attention to detail",
+    "Billing software, spreadsheets and shared document systems",
+    "Fluent written and spoken English",
+    "U.S. Eastern business hours, 9am-5pm ET minimum",
+    "HIPAA knowledge or willingness to train"
+   ],
+   "source_url": "https://apply.workable.com/j/7447E2293D",
+   "official_company_url": "https://apply.workable.com/gilbert-pharmaceuticals/",
+   "application_url": "https://apply.workable.com/j/7447E2293D",
+   "posted_date": "2026-10-12",
+   "deadline": "",
+   "last_verified": "2026-12-12",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Workable on 12 Dec 2026, company Gilbert-pharmaceuticals, location Egypt, workplace Remote, published 12 Oct 2026. The posting says remote and international candidates welcome, full-time independent contractor, compensation to be confirmed.",
+   "match_score": 64,
+   "fit_label": "Possible match - needs review (U.S. hours, healthcare billing experience not on his CV)",
+   "official_page_proves": [
+    "Live on apply.workable.com, company Gilbert-pharmaceuticals, checked 12 Dec 2026.",
+    "Location Egypt, workplace Remote, international candidates welcome.",
+    "Hours: U.S. Eastern business hours, 9am-5pm ET minimum.",
+    "Full-time independent contractor; compensation to be confirmed.",
+    "Requires 2+ years healthcare administration, medical or pharmacy billing, or client services."
+   ],
+   "paid_hours": "Full-time on U.S. Eastern business hours, which in Cairo means roughly 4pm to midnight.",
+   "required_overlap": "9am-5pm ET minimum, so a Cairo evening and night schedule.",
+   "pay_status": "Compensation to be confirmed. No figure stated, so no pay-floor check is possible.",
+   "limits_touched": [
+    "U.S. Eastern hours fall outside his stated 3-7pm Cairo overlap.",
+    "Healthcare and pharmacy billing experience is asked for; his billing experience is telecom customer billing.",
+    "Independent contractor, not employment.",
+    "Pay not stated."
+   ],
+   "risk_flags": [
+    "U.S. Eastern hours",
+    "Healthcare billing experience gap",
+    "Independent contractor",
+    "Pay not stated"
+   ],
+   "match_reasons": [
+    "Billing queries and accounts follow-up were part of his daily work at Vodafone",
+    "He is used to patient-style contact handling: phone, email, chat and portal",
+    "Records, documentation and deadline tracking match his QA and documentation habits",
+    "Remote from Egypt, which the posting names explicitly"
+   ],
+   "matching_skills": [
+    "Billing and account enquiries",
+    "Multi-channel customer communication",
+    "CRM records and documentation",
+    "Deadline and follow-up discipline",
+    "English fluency"
+   ],
+   "skill_gaps": [
+    "Healthcare or pharmacy billing",
+    "HIPAA compliance",
+    "Licensing and credentialing paperwork"
+   ],
+   "added_at": "2026-12-12T07:47:00Z"
   }
  ]
 }
