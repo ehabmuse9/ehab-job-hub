@@ -170,6 +170,34 @@
     "job-2026-12-12-002"
    ],
    "notes": "All thirteen earlier postings re-checked on their employer pages and still open. One new verified role: TransPerfect Player Support Agent (78, freelance, remote with Cairo listed). Rejected: Syrve Customer Support Specialist L1 (remote Cairo at 20,000-30,000 EGP but a 2-2 work schedule, which he rules out); Tamara Real-Time Analyst (on-site Cairo office); Tabby Partner Support Specialist (on-site Egypt); TJM Labs Pharmacy Bot Support Specialist (requires 2+ years in a pharmacy environment, scored 59); Darkroom Data Analyst (2-4 years analytics and FP&A, EST hours, scored 38); Harvey CX Data Analyst (senior US role at 112-168k); Bosta Customer Care Agent and IT Operation Specialist; Soum After-Sales CX; Aleph Customer Portal Support; Agoda Cairo roles (Spanish or Russian); Commvault (European language); Remofirst BI Analyst and Product Operations Manager; Cognna Technical Support Team Lead."
+  },
+  {
+   "run_id": "run-2026-12-14",
+   "date": "2026-12-14",
+   "started_at": "2026-12-14T07:46:00Z",
+   "finished_at": "2026-12-14T07:52:00Z",
+   "candidates_reviewed": 13,
+   "verified": 0,
+   "newly_published": 0,
+   "rejected_or_skipped": 13,
+   "published_job_ids": [],
+   "rechecked_job_ids": [
+    "job-2026-12-07-004",
+    "job-2026-12-06-001",
+    "job-2026-12-08-001",
+    "job-2026-12-08-002",
+    "job-2026-12-09-001",
+    "job-2026-12-10-001",
+    "job-2026-12-10-002",
+    "job-2026-12-10-003",
+    "job-2026-12-10-004",
+    "job-2026-12-10-005",
+    "job-2026-12-10-006",
+    "job-2026-12-12-001",
+    "job-2026-12-12-002",
+    "job-2026-12-13-001"
+   ],
+   "notes": "All fourteen published postings re-checked on their employer pages and still open. No new role cleared verification. Rejected: Envisiones Service Operations Specialist (24/7 rotating shifts including nights, El Sheikh Zayed City location); Scale Army IT Operations Coordinator (2-4 years operations, executive support or IT administration, US business hours, scored 59); Soum After-Sales CX and Bosta IT Operation Specialist and Aleph Customer Portal Support (previously rejected); Agoda Cairo roles (Spanish or Russian); Commvault (European language); Hire Hangar MSP Senior Technical Support (senior); Cognna Technical Support Team Lead (lead level); a new Data, Business Intelligence and Systems Integration Analyst on the same Greenhouse board 'utt' as the skipped Business Analyst role, so the same unconfirmed-employer problem applies; Muller's Solutions BMC Helix (hybrid); 99brightminds L1/L2 (CS degree and Australian overnight shifts); TJM Labs (pharmacy experience required)."
   }
  ]
 }
