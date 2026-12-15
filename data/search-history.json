@@ -198,6 +198,36 @@
     "job-2026-12-13-001"
    ],
    "notes": "All fourteen published postings re-checked on their employer pages and still open. No new role cleared verification. Rejected: Envisiones Service Operations Specialist (24/7 rotating shifts including nights, El Sheikh Zayed City location); Scale Army IT Operations Coordinator (2-4 years operations, executive support or IT administration, US business hours, scored 59); Soum After-Sales CX and Bosta IT Operation Specialist and Aleph Customer Portal Support (previously rejected); Agoda Cairo roles (Spanish or Russian); Commvault (European language); Hire Hangar MSP Senior Technical Support (senior); Cognna Technical Support Team Lead (lead level); a new Data, Business Intelligence and Systems Integration Analyst on the same Greenhouse board 'utt' as the skipped Business Analyst role, so the same unconfirmed-employer problem applies; Muller's Solutions BMC Helix (hybrid); 99brightminds L1/L2 (CS degree and Australian overnight shifts); TJM Labs (pharmacy experience required)."
+  },
+  {
+   "run_id": "run-2026-12-15",
+   "date": "2026-12-15",
+   "started_at": "2026-12-15T07:46:00Z",
+   "finished_at": "2026-12-15T07:52:00Z",
+   "candidates_reviewed": 14,
+   "verified": 1,
+   "newly_published": 1,
+   "rejected_or_skipped": 13,
+   "published_job_ids": [
+    "job-2026-12-15-001"
+   ],
+   "rechecked_job_ids": [
+    "job-2026-12-07-004",
+    "job-2026-12-06-001",
+    "job-2026-12-08-001",
+    "job-2026-12-08-002",
+    "job-2026-12-09-001",
+    "job-2026-12-10-001",
+    "job-2026-12-10-002",
+    "job-2026-12-10-003",
+    "job-2026-12-10-004",
+    "job-2026-12-10-005",
+    "job-2026-12-10-006",
+    "job-2026-12-12-001",
+    "job-2026-12-12-002",
+    "job-2026-12-13-001"
+   ],
+   "notes": "All fourteen earlier postings re-checked on their employer pages and still open. One new verified role: WorkMotion Operations Associate (Finance), 72, remote Egypt at CET hours, posted today. Rejected: WorkMotion Operations Associate (CX) (the posting on the Canaan board is closed to new applications); WorkMotion Jr CS Account Manager (German speaker); Sutherland English Customer Service Representatives (New Cairo, on-site); UniTriTeam EDC Data Entry Specialist (medical background and US time zones); Tabby Partner Support (on-site); Tamara Real-Time Analyst (on-site); Envisiones Service Operations Specialist (24/7 rotating shifts); Scale Army IT Operations Coordinator (US hours, scored 59); Soum After-Sales CX, Bosta IT Operation Specialist, Aleph Customer Portal Support, Agoda Cairo (Spanish or Russian), Commvault (European language), Hire Hangar MSP Senior Technical Support, Cognna Support Team Lead, Muller's Solutions BMC Helix (hybrid)."
   }
  ]
 }
