@@ -228,6 +228,35 @@
     "job-2026-12-13-001"
    ],
    "notes": "All fourteen earlier postings re-checked on their employer pages and still open. One new verified role: WorkMotion Operations Associate (Finance), 72, remote Egypt at CET hours, posted today. Rejected: WorkMotion Operations Associate (CX) (the posting on the Canaan board is closed to new applications); WorkMotion Jr CS Account Manager (German speaker); Sutherland English Customer Service Representatives (New Cairo, on-site); UniTriTeam EDC Data Entry Specialist (medical background and US time zones); Tabby Partner Support (on-site); Tamara Real-Time Analyst (on-site); Envisiones Service Operations Specialist (24/7 rotating shifts); Scale Army IT Operations Coordinator (US hours, scored 59); Soum After-Sales CX, Bosta IT Operation Specialist, Aleph Customer Portal Support, Agoda Cairo (Spanish or Russian), Commvault (European language), Hire Hangar MSP Senior Technical Support, Cognna Support Team Lead, Muller's Solutions BMC Helix (hybrid)."
+  },
+  {
+   "run_id": "run-2026-12-16",
+   "date": "2026-12-16",
+   "started_at": "2026-12-16T07:46:00Z",
+   "finished_at": "2026-12-16T07:53:00Z",
+   "candidates_reviewed": 11,
+   "verified": 0,
+   "newly_published": 0,
+   "rejected_or_skipped": 11,
+   "published_job_ids": [],
+   "rechecked_job_ids": [
+    "job-2026-12-07-004",
+    "job-2026-12-06-001",
+    "job-2026-12-08-001",
+    "job-2026-12-08-002",
+    "job-2026-12-09-001",
+    "job-2026-12-10-001",
+    "job-2026-12-10-002",
+    "job-2026-12-10-003",
+    "job-2026-12-10-004",
+    "job-2026-12-10-005",
+    "job-2026-12-10-006",
+    "job-2026-12-12-001",
+    "job-2026-12-12-002",
+    "job-2026-12-13-001",
+    "job-2026-12-15-001"
+   ],
+   "notes": "All fifteen published postings re-checked on their employer pages and still open. No new role cleared verification. Rejected: GamaLearn Technical Business Analyst (5+ years of enterprise requirements documentation); inDrive Moderator of Orders Feed (the posting 404s in a browser, so it is not live despite a cached page still resolving); Impact Brands Customer Support Agent (Recruitee page says the job was removed); Syrve Technical Support Specialist L1 and Customer Support Specialist L1 (2-2 schedule); Sutherland Cairo and Alexandria roles (on-site); Tabby, Tamara and Envisiones (on-site or 24/7 rotating shifts); UniTriTeam EDC Data Entry (medical background, US hours); Scale Army IT Operations Coordinator (US hours, 59)."
   }
  ]
 }
