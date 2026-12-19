@@ -290,21 +290,22 @@
    "notes": "All fifteen earlier postings re-checked on their employer pages and still open. One new verified role: Community Phone Customer Support Representative (76), remote Egypt, US shifts, $6/hour plus commission, confirmed by opening the Rippling page in a browser. Rejected: ZainTECH Service Quality and Reporting Analyst (New Cairo City, on-site); Gini Talent Data Operations Specialist (aggregator listing only, no employer ATS page found); RemoFirst CXG Data Specialist (aggregator view page only); Soum After-Sales CX, Bosta IT Operation Specialist, Aleph Customer Portal Support, Agoda Cairo (Spanish or Russian), Commvault (European language), Cognna Support Team Lead, 99brightminds L1/L2 (CS degree and Australian overnight shifts), TJM Labs (pharmacy experience), Muller's Solutions (hybrid)."
   },
   {
-   "run_id": "run-2026-12-18",
-   "date": "2026-12-18",
-   "started_at": "2026-12-18T07:46:00Z",
-   "finished_at": "2026-12-18T07:52:00Z",
-   "candidates_reviewed": 10,
-   "verified": 0,
-   "newly_published": 0,
-   "rejected_or_skipped": 10,
-   "published_job_ids": [],
+   "run_id": "run-2026-12-19",
+   "date": "2026-12-19",
+   "started_at": "2026-12-19T07:46:00Z",
+   "finished_at": "2026-12-19T07:55:00Z",
+   "candidates_reviewed": 12,
+   "verified": 1,
+   "newly_published": 1,
+   "rejected_or_skipped": 11,
+   "published_job_ids": [
+    "job-2026-12-19-001"
+   ],
    "rechecked_job_ids": [
     "job-2026-12-07-004",
     "job-2026-12-06-001",
     "job-2026-12-08-001",
     "job-2026-12-08-002",
-    "job-2026-12-09-001",
     "job-2026-12-10-001",
     "job-2026-12-10-002",
     "job-2026-12-10-003",
@@ -313,11 +314,9 @@
     "job-2026-12-10-006",
     "job-2026-12-12-001",
     "job-2026-12-12-002",
-    "job-2026-12-13-001",
-    "job-2026-12-15-001",
     "job-2026-12-17-001"
    ],
-   "notes": "All sixteen published postings re-checked on their employer pages and still open. No new role cleared verification. Rejected: MoneyHash Technical Support Engineer MENA (3+ years technical support and payment API troubleshooting, Postman, on-call); T63 Arabic Media transcription specialist (6 months transcription or annotation experience mandatory, project work, no pay stated); Expatrio Customer Support Team Lead eSIM (team lead level); Pavago Full-Stack Software Engineer (engineering); T63 LiDAR annotation roles (annotation project work); Community Phone Customer Support Team Leader (lead level); Soum After-Sales CX, Bosta IT Operation Specialist, Aleph Customer Portal Support, Agoda Cairo (Spanish or Russian), Commvault (European language), Cognna Support Team Lead, 99brightminds L1/L2 (CS degree and Australian overnight shifts), Muller's Solutions (hybrid)."
+   "notes": "Every published posting was opened in the browser this time, because yesterday's page-fetch recheck missed closures. Closed and removed: Preply Customer Care Specialist (Egypt) - Ashby says job not found; TransPerfect Player Support Agent - Recruitee says the job was removed; WorkMotion Operations Associate (Finance) - the Workable posting 404s and the title is gone from WorkMotion's board. New and published: Soum Commercial Analyst (Pricing, Cars), 61, live on Soum's Lever board. Rejected: Scale Army Technical Business Analyst ($1.7K/month, actually an L2/L3 technical support engineer role needing coding and SQL); Soum Junior Merchandising Specialist (junior but merchandising and campaign ownership he has never done, scored 57); Abwaab Customer Support Specialist (freshteam link dead, board now only shows Oman marketing and Amman sales roles); Storm Ideas Client Operations Coordinator (position no longer available); WorkMotion Operations Associate (Direct Hiring) (asks 3-5 years in HR, payroll or global workforce management)."
   }
  ]
 }
