@@ -347,6 +347,38 @@
     "job-2026-12-19-001"
    ],
    "notes": "All fourteen published postings opened in the browser and still live; nothing closed today. New and published: Scale Army Careers Customer Specialist - Onboarding, 66, live on the agency's Ashby board, $1,500-$1,800 a month, 5pm to 1am Cairo shift, unnamed U.S. tax-software client. Seen and not published: Preply Customer Care Specialist is live again under a new posting ID but Ehab already applied on 9 Dec. Rejected: Nasoft Business Analyst Cairo remote (needs strong ERP and SaaS business-analysis experience, scored 40); Smart Return Business Analyst remote (minimum 3 years in business analysis and requirements documentation, scored 48); T63 LiDAR Data Labeling (annotation project work); Notify's copy of the Preply Egypt January role (posting closed there)."
+  },
+  {
+   "run_id": "run-2026-12-21",
+   "date": "2026-12-21",
+   "started_at": "2026-12-21T07:34:00Z",
+   "finished_at": "2026-12-21T07:42:00Z",
+   "candidates_reviewed": 11,
+   "verified": 2,
+   "newly_published": 2,
+   "rejected_or_skipped": 9,
+   "published_job_ids": [
+    "job-2026-12-21-001",
+    "job-2026-12-21-002"
+   ],
+   "rechecked_job_ids": [
+    "job-2026-12-07-004",
+    "job-2026-12-06-001",
+    "job-2026-12-08-001",
+    "job-2026-12-08-002",
+    "job-2026-12-10-001",
+    "job-2026-12-10-002",
+    "job-2026-12-10-003",
+    "job-2026-12-10-004",
+    "job-2026-12-10-005",
+    "job-2026-12-10-006",
+    "job-2026-12-12-001",
+    "job-2026-12-12-002",
+    "job-2026-12-17-001",
+    "job-2026-12-19-001",
+    "job-2026-12-20-001"
+   ],
+   "notes": "All fifteen previously published postings opened in the browser and still live; nothing closed today. New and published, both scoring 70+ with tailored CVs built: T63 Live Operation Agent (Cairo, remote, 71) and Scale Army Careers E-commerce Support Rep (entry level, U.S. Central hours, 74). Rejected or skipped: Ridgeline Agency Junior Associate Customer Support (only visible through aggregators, no employer page found); Yaga Arabic Customer Happiness Specialist (aggregator only); Utubooking travel booking support (aggregator only); Nawy contact centre Cairo (on-site); T63 Arabic transcription and LiDAR annotation roles (project work); Talkpush solutions engineer (engineering)."
   }
  ]
 }
