@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T08:00:00Z",
+ "generated_at": "2026-12-25T08:00:00Z",
  "generated_by": "Instinct",
- "notes": "Published by Instinct after the 24 Dec 2026 job search run. Every posting listed was opened in a real browser today and is live. Scale Army cut its Junior Customer Specialist - Onboarding pay from $1,500-$1,800 to $1,000 a month; the entry is updated. Submitted with his approval on 22 Dec: Pavago and T63, both confirmed. Still waiting on him: Community Phone Customer Support Representative 76 (his 30-second Loom video) and Scale Army E-commerce Support Rep 74 (the same video plus their own questions). Applications submitted: ErthDev, TSMG, Spiralyze, Manara, Preply (9 Dec), Platinumlist, Soum CX Escalation, respond.io, AspenView (10 Dec), Pavago, T63 (22 Dec).",
+ "notes": "Published by Instinct after the 25 Dec 2026 job search run. Every posting listed was opened in a real browser today and is live. Submitted with his approval: Pavago and T63 on 22 Dec, Community Phone on 24 Dec, all confirmed on the employer's page. Left to do: Scale Army E-commerce Support Rep 74, which needs his own recording inside their portal plus their own questions. Applications submitted: ErthDev, TSMG, Spiralyze, Manara, Preply (9 Dec), Platinumlist, Soum CX Escalation, respond.io, AspenView (10 Dec), Pavago, T63 (22 Dec), Community Phone (24 Dec).",
  "jobs": [
   {
    "id": "job-2026-12-07-004",
@@ -34,7 +34,7 @@
    "application_url": "https://spiralyze.pinpointhq.com/en/postings/7e3576e5-4946-4268-b50d-562432278c3f",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on Spiralyze's own Pinpoint careers page (spiralyze.pinpointhq.com), re-checked live 8 Dec 2026. The page states Remote (Cairo), fully remote, Full Time, pay USD 800-1,200 per month, flexible hours with a required overlap of 8am-12pm EST, and Google Sheets as a requirement. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
    "match_score": 70,
@@ -113,7 +113,7 @@
    "application_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
    "posted_date": "2026-11-26",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Re-checked live on Manara's own Breezy HR careers page (manara.breezy.hr) on 7 Dec 2026; the page still states Remote (Egypt), full-time, 8 hours/day, with a schedule that may split across mornings and evenings. Salary is not stated. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
    "match_score": 68,
@@ -188,7 +188,7 @@
    "application_url": "https://jobs.lever.co/tsmg/b5809f05-3fb5-4328-8001-1eff63dc2242",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on TSMG's own Lever board (jobs.lever.co/tsmg) on 8 Dec 2026. The page states Remote in Egypt, department AI/ML Data Collection, and lists coordination, onboarding, scheduling and logistics duties. Employment type, hours, pay and project duration are not stated. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
    "match_score": 72,
@@ -267,7 +267,7 @@
    "application_url": "https://www.erthdev.com/en/careers/operations-coordinator",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on ErthDev's own careers page (erthdev.com/en/careers/operations-coordinator) on 8 Dec 2026. The page states Egypt, fully remote, part-time, flexible hours with collaboration overlap, and lists benefits including paid annual and sick leave, performance bonuses, medical insurance and equipment support. Pay is not stated. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
    "match_score": 69,
@@ -284,6 +284,1242 @@
    "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
    "limits_touched": [
     "Pay is unstated, so the 5,000 EGP floor cannot be checked.",
+    "Hours per week are unstated, so it cannot be confirmed against his 6-hour-day statement.",
+    "The employer is very new (domain registered June 2026) with a small public footprint; that is a risk flag, not a rule against applying."
+   ],
+   "match_reasons": [
+    "Possible match, needs review. Do not treat as a recommendation until pay and hours are known.",
+    "Part-time, fully remote from Egypt with flexible hours, which fits his stated preference",
+    "Follow-ups, checklists, documentation and onboarding are the core of his Vodafone work",
+    "No years-of-experience gate and no degree requirement"
+   ],
+   "matching_skills": [
+    "Onboarding and mentoring",
+    "Process documentation and SOPs",
+    "Follow-ups and escalation",
+    "Cross-team coordination",
+    "English and Arabic",
+    "Remote async work"
+   ],
+   "skill_gaps": [
+    "Vendor coordination and office logistics are new",
+    "No formal operations title on his CV"
+   ],
+   "risk_flags": [
+    "Employer founded 2026: domain registered 8 June 2026, 2-10 employees on LinkedIn, no independent reviews or employee posts found",
+    "Pay unstated",
+    "Hours per week unstated",
+    "Six-stage hiring process including an operations scenario"
+   ],
+   "added_at": "2026-12-08T07:52:00Z"
+  },
+  {
+   "id": "job-2026-12-10-001",
+   "company": "JustMarkets",
+   "title": "Customer Support Specialist (Egypt)",
+   "category": "Remote Customer Support",
+   "location": "Remote (MENA)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt",
+    "MENA"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry-mid",
+   "description": "Customer support for an online trading broker, serving Arabic-speaking clients through live chat, email and phone. Resolve product and service questions, analyse customer data to pick the right solution, document cases, follow up to resolution and diffuse conflict.",
+   "requirements": [
+    "Fluent Arabic and English (French an advantage)",
+    "Computer literacy and Google Workspace",
+    "Own laptop with 16GB RAM or a Mac from 2015 onwards",
+    "Stable internet connection"
+   ],
+   "source_url": "https://job-boards.greenhouse.io/justmarkets/jobs/4240916101",
+   "official_company_url": "https://job-boards.greenhouse.io/justmarkets",
+   "application_url": "https://job-boards.greenhouse.io/justmarkets/jobs/4240916101",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on JustMarkets' own Greenhouse board (job-boards.greenhouse.io/justmarkets) on 10 Dec 2026. The page states the role covers MENA and Arabic-speaking clients, channels are chats, emails and phone calls, and lists the laptop and internet requirements. Salary is not stated.",
+   "match_score": 82,
+   "fit_label": "Strong match",
+   "official_page_proves": [
+    "Live on job-boards.greenhouse.io/justmarkets, checked 10 Dec 2026.",
+    "Arabic and English support for MENA clients.",
+    "Channels: live chat, email and phone.",
+    "Requires own laptop with 16GB RAM and stable internet.",
+    "Salary not stated."
+   ],
+   "paid_hours": "Full-time; shift pattern not stated on the posting.",
+   "required_overlap": "Not stated.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Phone calls are part of the role, not chat only.",
+    "Shift pattern not stated.",
+    "Salary unstated."
+   ],
+   "match_reasons": [
+    "Three and a half years of Arabic and English support work at Vodafone UK, which is the core of this role",
+    "95%+ QA compliance and Top #1 agent ranking in Q1 2024",
+    "16GB laptop requirement matches what he has told us",
+    "Fully remote from Egypt"
+   ],
+   "matching_skills": [
+    "Arabic and English customer support",
+    "Chat, email and voice channels",
+    "Billing and account enquiries",
+    "CRM documentation",
+    "De-escalation",
+    "QA compliance"
+   ],
+   "skill_gaps": [
+    "No experience with trading or financial products",
+    "French would be an advantage and he does not have it"
+   ],
+   "risk_flags": [
+    "Phone calls included",
+    "Shift pattern not stated",
+    "Salary not stated",
+    "Financial-services product knowledge needed"
+   ],
+   "added_at": "2026-12-10T07:47:00Z"
+  },
+  {
+   "id": "job-2026-12-10-002",
+   "company": "Platinumlist",
+   "title": "Regional Customer Support Agent (Egypt, Remote)",
+   "category": "Remote Customer Support",
+   "location": "Remote (Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "mid",
+   "description": "Customer support for a GCC ticketing and events platform. Handle ticketing, refund and event questions across calls, email, WhatsApp, social media and Intercom, support customers live during events, and work flexible shifts including evenings, weekends and public holidays.",
+   "requirements": [
+    "Native Arabic with fluent English",
+    "Minimum 2 years in customer service",
+    "Comfortable with high volume and multi-channel work",
+    "Flexible shifts including evenings, weekends and holidays"
+   ],
+   "source_url": "https://apply.workable.com/platinum-list/j/9BFA94D75D/",
+   "official_company_url": "https://apply.workable.com/platinum-list/",
+   "application_url": "https://apply.workable.com/platinum-list/j/9BFA94D75D/",
+   "posted_date": "2026-11-09",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Platinumlist's own Workable board on 10 Dec 2026, posted 9 Nov 2026. The posting states Egypt (Remote), full-time, customer support, native Arabic with fluent English, minimum 2 years customer service, and multi-channel work including calls, email, WhatsApp, social media and Intercom. Salary is not stated.",
+   "match_score": 76,
+   "fit_label": "Strong match",
+   "official_page_proves": [
+    "Live on apply.workable.com/platinum-list, checked 10 Dec 2026, posted 9 Nov 2026.",
+    "Location Egypt, remote, full-time.",
+    "Native Arabic and fluent English required.",
+    "Multi-channel: calls, email, WhatsApp, social media, Intercom.",
+    "Salary not stated."
+   ],
+   "paid_hours": "Full-time with flexible shifts including evenings, weekends and public holidays, plus availability during peak event periods.",
+   "required_overlap": "Not stated; the work follows GCC event schedules.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Evening, weekend and holiday shifts.",
+    "Calls are part of the channel mix.",
+    "Salary unstated."
+   ],
+   "match_reasons": [
+    "Native Arabic and professional English is exactly his language profile",
+    "3.5 years of high-volume customer service, above their 2-year minimum",
+    "He has worked complaint resolution and refunds end to end",
+    "Remote from Egypt"
+   ],
+   "matching_skills": [
+    "Arabic and English",
+    "Complaint and refund handling",
+    "High-volume queues",
+    "CRM documentation",
+    "De-escalation",
+    "Shift availability"
+   ],
+   "skill_gaps": [
+    "No ticketing or events-industry experience",
+    "Intercom not in his toolset"
+   ],
+   "risk_flags": [
+    "Calls included",
+    "Evening, weekend and holiday shifts",
+    "Salary not stated",
+    "GCC event peaks can be intense"
+   ],
+   "added_at": "2026-12-10T07:47:00Z"
+  },
+  {
+   "id": "job-2026-12-10-003",
+   "company": "Soum",
+   "title": "CX Escalation Specialist",
+   "category": "Remote Customer Support",
+   "location": "Remote (Cairo listed)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry-mid",
+   "description": "Own customer support tickets from creation to closure for a MENA re-commerce marketplace: pick up queued tickets within SLA, resolve buyer and seller issues at first contact, trigger refund and payment reversals within defined rules, document every case and escalate only with a documented attempt.",
+   "requirements": [
+    "Ticket ownership and SLA discipline",
+    "Clear written communication",
+    "Accurate case documentation",
+    "Willingness to work rotational shifts including weekends"
+   ],
+   "source_url": "https://jobs.lever.co/soum/80134549-dcd6-4878-b96f-bc0414ce2862",
+   "official_company_url": "https://jobs.lever.co/soum",
+   "application_url": "https://jobs.lever.co/soum/80134549-dcd6-4878-b96f-bc0414ce2862",
+   "posted_date": "2026-07-21",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Soum's own Lever board (jobs.lever.co/soum) on 10 Dec 2026, posted 21 Jul 2026. The posting lists Remote and Cairo as locations, full-time, rotational shifts including weekends, and describes Tier 1 ticket ownership with refund and payment reversal authority. Salary is not stated.",
+   "match_score": 74,
+   "fit_label": "Strong match",
+   "official_page_proves": [
+    "Live on jobs.lever.co/soum, checked 10 Dec 2026, posted 21 Jul 2026.",
+    "Locations listed include Remote and Cairo.",
+    "Full-time, rotational shifts including weekends.",
+    "Tier 1 ticket ownership, refunds and payment reversals within defined rules.",
+    "Salary not stated."
+   ],
+   "paid_hours": "Full-time with rotational shifts including weekends.",
+   "required_overlap": "Not stated.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Rotational shifts including weekends.",
+    "Salary unstated."
+   ],
+   "match_reasons": [
+    "Case ownership from first contact to closure is what he did daily at Vodafone",
+    "95%+ QA compliance matches their documentation and SLA emphasis",
+    "Refund and billing resolution is his existing experience",
+    "Remote, with Cairo listed as a location"
+   ],
+   "matching_skills": [
+    "Case ownership",
+    "Escalation with documentation",
+    "QA and SLA compliance",
+    "Refund and billing resolution",
+    "Written Arabic and English"
+   ],
+   "skill_gaps": [
+    "No marketplace or re-commerce experience",
+    "No experience with Soum's internal tooling"
+   ],
+   "risk_flags": [
+    "Rotational weekend shifts",
+    "Salary not stated",
+    "Startup environment"
+   ],
+   "added_at": "2026-12-10T07:47:00Z"
+  },
+  {
+   "id": "job-2026-12-10-004",
+   "company": "respond.io",
+   "title": "Technical Customer Support (EMEA, Arabic Speaker)",
+   "category": "Remote Customer Support",
+   "location": "Remote (Egypt eligible)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry-mid",
+   "description": "Technical support for a business messaging platform that handles customer conversations across chat, calls and email. Help customers with product and integration questions in written channels, with Arabic as the primary language for the EMEA team.",
+   "requirements": [
+    "Arabic speaker with strong English",
+    "Technical support experience",
+    "Comfortable explaining product and integration issues in writing"
+   ],
+   "source_url": "https://respond-io.breezy.hr/p/042f2069a059-technical-customer-support-emea",
+   "official_company_url": "https://respond-io.breezy.hr/",
+   "application_url": "https://respond-io.breezy.hr/p/042f2069a059-technical-customer-support-emea",
+   "posted_date": "2025-10-15",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on respond.io's own Breezy board on 10 Dec 2026. The page names the role Technical Customer Support (EMEA - Arabic Speaker), marks it remote, and the structured data lists Egypt as an eligible applicant country. The posting date shown is 15 Oct 2025, so it is a long-running requisition. Salary is not stated.",
+   "match_score": 71,
+   "fit_label": "Strong match - long-running posting, worth confirming it is actively hiring",
+   "official_page_proves": [
+    "Live on respond-io.breezy.hr, checked 10 Dec 2026.",
+    "Role: Technical Customer Support (EMEA - Arabic Speaker), remote.",
+    "Structured data lists Egypt as an eligible country.",
+    "Posted 15 Oct 2025, so the requisition has been open a long time.",
+    "Salary not stated."
+   ],
+   "paid_hours": "Full-time; hours not stated.",
+   "required_overlap": "EMEA team, so likely European working hours.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Hours not stated.",
+    "Salary unstated."
+   ],
+   "match_reasons": [
+    "Technical troubleshooting in written channels is his daily work",
+    "Arabic native plus professional English matches the Arabic-speaker requirement",
+    "He also builds API and Python automation, which helps with messaging-platform questions",
+    "Remote with Egypt explicitly eligible"
+   ],
+   "matching_skills": [
+    "Technical troubleshooting",
+    "Live chat support",
+    "Arabic and English",
+    "REST APIs and Python",
+    "Documentation"
+   ],
+   "skill_gaps": [
+    "No experience with respond.io or WhatsApp Business API tooling",
+    "SaaS technical support differs from telecom support"
+   ],
+   "risk_flags": [
+    "Posted Oct 2025 and still open, which can mean a rolling pipeline",
+    "Salary not stated",
+    "Hours not stated"
+   ],
+   "added_at": "2026-12-10T07:47:00Z"
+  },
+  {
+   "id": "job-2026-12-10-005",
+   "company": "AspenView Technology Partners",
+   "title": "Language Data Analyst (Arabic)",
+   "category": "Data, Reporting and Quality",
+   "location": "Remote (Egypt, Jordan, UAE)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt",
+    "Jordan",
+    "UAE"
+   ],
+   "employment_type": "contract",
+   "weekly_hours": 40,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry-mid",
+   "description": "Data quality work on multilingual text classifiers: analyse classifier output in Arabic and English, find error patterns, improve rules and taxonomy translation, and support parser development for a US client. Fully remote, 40 hours a week, contract for up to 8 months, own device.",
+   "requirements": [
+    "Strong Arabic and English",
+    "Detail-oriented data analysis",
+    "Comfortable with classification and quality review",
+    "Own laptop (BYOD)"
+   ],
+   "source_url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4389817009",
+   "official_company_url": "https://job-boards.greenhouse.io/aspenviewtech",
+   "application_url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4389817009",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on AspenView Technology Partners' own Greenhouse board on 10 Dec 2026. The page states Egypt, Jordan and UAE, fully remote, full-time 40 hours a week, a contract engagement of up to 8 months, BYOD, and Arabic language analysis work on multilingual classifiers. Salary is not stated.",
+   "match_score": 68,
+   "fit_label": "Possible match - needs review (fixed-term contract, quality-focused rather than support)",
+   "official_page_proves": [
+    "Live on job-boards.greenhouse.io/aspenviewtech, checked 10 Dec 2026.",
+    "Locations: Egypt, Jordan, UAE; fully remote.",
+    "Full-time 40 hours a week, contract up to 8 months, BYOD.",
+    "Work is Arabic and English language data quality for classifiers.",
+    "Salary not stated."
+   ],
+   "paid_hours": "Full-time, 40 hours a week, fixed-term contract up to 8 months.",
+   "required_overlap": "US client, but hours are not stated.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Fixed-term contract of up to 8 months rather than permanent.",
+    "BYOD, so his laptop must meet their bar.",
+    "Salary unstated."
+   ],
+   "match_reasons": [
+    "Native Arabic with professional English is the core requirement",
+    "His QA work was quality review against rules and standards, which is the shape of this job",
+    "Remote and open to Egypt"
+   ],
+   "matching_skills": [
+    "Arabic and English",
+    "Quality review against standards",
+    "Attention to detail",
+    "Reporting on error patterns"
+   ],
+   "skill_gaps": [
+    "No hands-on NLP, taxonomy or classifier work",
+    "Contract role rather than permanent"
+   ],
+   "risk_flags": [
+    "Fixed-term contract up to 8 months",
+    "Salary not stated",
+    "Data-labelling style work can be repetitive"
+   ],
+   "added_at": "2026-12-10T07:47:00Z"
+  },
+  {
+   "id": "job-2026-12-10-006",
+   "company": "Indeed (listed via Utt on Greenhouse)",
+   "title": "Business Analyst (CST Timezone)",
+   "category": "Junior Business Analysis",
+   "location": "Remote (Cairo, Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "mid",
+   "description": "Business Analyst II for a payments operations team: prepare client-specific reports, support payment criteria documents, build and maintain internal processing tools, run quality control and secondary QA reviews, and analyse data to support operational decisions.",
+   "requirements": [
+    "2-5 years in business analysis or a related analytical role",
+    "Strong Excel",
+    "Data collection and validation",
+    "Quality assurance mindset",
+    "CST timezone working hours"
+   ],
+   "source_url": "https://job-boards.greenhouse.io/utt/jobs/4517773009",
+   "official_company_url": "https://job-boards.greenhouse.io/utt",
+   "application_url": "https://job-boards.greenhouse.io/utt/jobs/4517773009",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "cross-checked",
+   "verification_evidence": "Live on the Greenhouse board with token 'utt' on 10 Dec 2026; the page header names Indeed and the role, Cairo Egypt, fully remote, full-time, department Operations. Because the board token and the named employer differ, who the actual employing entity is should be confirmed before applying. Salary is not stated.",
+   "match_score": 68,
+   "fit_label": "Possible match - needs review (CST hours and employer identity to confirm)",
+   "official_page_proves": [
+    "Live on job-boards.greenhouse.io/utt, checked 10 Dec 2026.",
+    "Title Business Analyst (CST Timezone), Cairo Egypt, fully remote, full-time.",
+    "Requires 2-5 years business analysis or related analytical experience and strong Excel.",
+    "The role is in a client's Operations team, described as data-driven payment services.",
+    "Salary not stated."
+   ],
+   "paid_hours": "Full-time on CST (US Central) hours, which is roughly 5pm to 1am Cairo.",
+   "required_overlap": "CST timezone is in the job title, so the working day follows US Central hours.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "CST working hours mean a late-evening to early-morning day in Cairo, which is outside the 3-7pm overlap he said he could offer.",
+    "Requires 2-5 years in a business analysis role.",
+    "Salary unstated."
+   ],
+   "match_reasons": [
+    "His QA and reporting work maps onto the quality control and client reporting duties",
+    "Strong Excel and documentation are already part of his toolkit",
+    "Remote from Cairo, where he lives"
+   ],
+   "matching_skills": [
+    "Quality assurance and validation",
+    "Reporting",
+    "Excel",
+    "Process documentation",
+    "Stakeholder communication"
+   ],
+   "skill_gaps": [
+    "No business-analyst job title or requirements-gathering experience",
+    "CST hours clash with his stated availability",
+    "Payments domain is new"
+   ],
+   "risk_flags": [
+    "CST working hours",
+    "Employer identity to confirm (board token utt, page says Indeed)",
+    "Salary not stated"
+   ],
+   "added_at": "2026-12-10T07:47:00Z"
+  },
+  {
+   "id": "job-2026-12-12-001",
+   "company": "Pavago",
+   "title": "Customer Service Representative (High-Volume Support, Zendesk & Live Chat)",
+   "category": "Customer Support",
+   "location": "Remote (U.S. business hours)",
+   "remote_type": "remote",
+   "eligible_countries": [],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "junior",
+   "description": "High-volume inbound customer support for a U.S. client: 50 to 100+ tickets a day across chat, email and other channels, using Zendesk and live chat, with quality and speed targets.",
+   "requirements": [
+    "High-volume support experience (50-100+ tickets/day)",
+    "Zendesk and live chat",
+    "Clear written English",
+    "Flexibility for evenings and weekends",
+    "U.S. client business hours"
+   ],
+   "source_url": "https://apply.workable.com/pavago/j/F60E5C4A5B/",
+   "official_company_url": "https://apply.workable.com/pavago/",
+   "application_url": "https://apply.workable.com/pavago/j/F60E5C4A5B/",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Pavago's own Workable board on 12 Dec 2026, titled Customer Service Representative, full-time, remote, U.S. client business hours. The posting does not state which countries are eligible and does not state pay.",
+   "match_score": 73,
+   "fit_label": "Strong match on the work, with two things to settle before applying (U.S. hours, country eligibility)",
+   "official_page_proves": [
+    "Live on apply.workable.com/pavago, checked 12 Dec 2026.",
+    "Full-time, remote, U.S. client business hours with evening and weekend flexibility.",
+    "Explicitly a high-volume role: 50-100+ tickets a day across multiple channels.",
+    "Zendesk and live chat are the named tools.",
+    "Country eligibility and salary are not stated."
+   ],
+   "paid_hours": "Full-time on U.S. client business hours, which in Cairo means roughly 4pm to 1am.",
+   "required_overlap": "U.S. client business hours, with flexibility for evenings and weekends.",
+   "pay_status": "Not stated on the posting. No pay-floor check possible from an unstated figure.",
+   "limits_touched": [
+    "U.S. business hours land in his evening and night, beyond the 3-7pm Cairo overlap he offered.",
+    "Country eligibility is not stated; Egypt is not named.",
+    "Salary not stated."
+   ],
+   "risk_flags": [
+    "U.S. hours",
+    "Egypt eligibility not stated",
+    "Salary not stated",
+    "Zendesk experience not on his CV"
+   ],
+   "match_reasons": [
+    "He already handles 50+ contacts a day with 95%+ QA compliance",
+    "Chat and email are his daily channels, including 3-5 concurrent conversations",
+    "High-volume queue work is exactly what he did at Vodafone",
+    "Fully remote"
+   ],
+   "matching_skills": [
+    "High-volume support",
+    "Live chat and email",
+    "Concurrent conversations",
+    "CRM and ticketing",
+    "Complaint resolution",
+    "QA compliance"
+   ],
+   "skill_gaps": [
+    "Zendesk specifically (he used Vodafone's CRM)",
+    "No named experience with U.S. customers"
+   ],
+   "added_at": "2026-12-12T07:47:00Z",
+   "application_submitted": "2026-12-22"
+  },
+  {
+   "id": "job-2026-12-12-002",
+   "company": "Gilbert Pharmaceuticals",
+   "title": "Administrative Coordinator (Remote, Egypt)",
+   "category": "Operations / Administration",
+   "location": "Remote (Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "junior",
+   "description": "Administrative coordinator for a group of compounding pharmacies: billing and accounts-receivable follow-up, patient and prescriber communication by phone, email, chat and portal, order tracking through compounding and shipping, records and compliance documentation, and licence renewal calendars.",
+   "requirements": [
+    "2+ years in healthcare administration, medical or pharmacy billing, or client services",
+    "Strong organisation and attention to detail",
+    "Billing software, spreadsheets and shared document systems",
+    "Fluent written and spoken English",
+    "U.S. Eastern business hours, 9am-5pm ET minimum",
+    "HIPAA knowledge or willingness to train"
+   ],
+   "source_url": "https://apply.workable.com/j/7447E2293D",
+   "official_company_url": "https://apply.workable.com/gilbert-pharmaceuticals/",
+   "application_url": "https://apply.workable.com/j/7447E2293D",
+   "posted_date": "2026-10-12",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Workable on 12 Dec 2026, company Gilbert-pharmaceuticals, location Egypt, workplace Remote, published 12 Oct 2026. The posting says remote and international candidates welcome, full-time independent contractor, compensation to be confirmed.",
+   "match_score": 64,
+   "fit_label": "Possible match - needs review (U.S. hours, healthcare billing experience not on his CV)",
+   "official_page_proves": [
+    "Live on apply.workable.com, company Gilbert-pharmaceuticals, checked 12 Dec 2026.",
+    "Location Egypt, workplace Remote, international candidates welcome.",
+    "Hours: U.S. Eastern business hours, 9am-5pm ET minimum.",
+    "Full-time independent contractor; compensation to be confirmed.",
+    "Requires 2+ years healthcare administration, medical or pharmacy billing, or client services."
+   ],
+   "paid_hours": "Full-time on U.S. Eastern business hours, which in Cairo means roughly 4pm to midnight.",
+   "required_overlap": "9am-5pm ET minimum, so a Cairo evening and night schedule.",
+   "pay_status": "Compensation to be confirmed. No figure stated, so no pay-floor check is possible.",
+   "limits_touched": [
+    "U.S. Eastern hours fall outside his stated 3-7pm Cairo overlap.",
+    "Healthcare and pharmacy billing experience is asked for; his billing experience is telecom customer billing.",
+    "Independent contractor, not employment.",
+    "Pay not stated."
+   ],
+   "risk_flags": [
+    "U.S. Eastern hours",
+    "Healthcare billing experience gap",
+    "Independent contractor",
+    "Pay not stated"
+   ],
+   "match_reasons": [
+    "Billing queries and accounts follow-up were part of his daily work at Vodafone",
+    "He is used to patient-style contact handling: phone, email, chat and portal",
+    "Records, documentation and deadline tracking match his QA and documentation habits",
+    "Remote from Egypt, which the posting names explicitly"
+   ],
+   "matching_skills": [
+    "Billing and account enquiries",
+    "Multi-channel customer communication",
+    "CRM records and documentation",
+    "Deadline and follow-up discipline",
+    "English fluency"
+   ],
+   "skill_gaps": [
+    "Healthcare or pharmacy billing",
+    "HIPAA compliance",
+    "Licensing and credentialing paperwork"
+   ],
+   "added_at": "2026-12-12T07:47:00Z"
+  },
+  {
+   "id": "job-2026-12-17-001",
+   "company": "Community Phone",
+   "title": "Customer Support Representative (Egypt)",
+   "category": "Customer Support",
+   "location": "Remote (Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": 6,
+   "currency": "USD",
+   "salary_period": "hour",
+   "seniority": "junior",
+   "description": "Customer support for a US phone service aimed at small businesses and community organisations: handle inbound contacts, track concerns and trends, remove obstacles for customers, run save conversations with customers who want to cancel, and look for upsell opportunities. Zendesk or HubSpot experience is asked for.",
+   "requirements": [
+    "Excellent written and verbal English",
+    "Comfortable with Zendesk, HubSpot or similar",
+    "Calm under pressure, strong rapport",
+    "Multitasking and organisation",
+    "Availability across US time zones and rotating weekends"
+   ],
+   "source_url": "https://ats.rippling.com/community-phone-careers/jobs/6953087e-1764-40b2-b8b9-26dd830f3be3",
+   "official_company_url": "https://ats.rippling.com/community-phone-careers/jobs",
+   "application_url": "https://ats.rippling.com/community-phone-careers/jobs/6953087e-1764-40b2-b8b9-26dd830f3be3",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Community Phone's own Rippling careers board on 17 Dec 2026, rendered in a browser: title Customer Support Representative - Egypt, Remote (Egypt), Y Combinator-backed company. Pay stated as $6/hour base plus commission, shifts US time zones between 9am and 9pm EST with rotating weekends.",
+   "match_score": 76,
+   "fit_label": "Strong match on the work; the shift window and hourly pay are the things to weigh",
+   "official_page_proves": [
+    "Live on ats.rippling.com/community-phone-careers, opened in a browser on 17 Dec 2026.",
+    "Remote (Egypt), open to global hiring.",
+    "Pay stated: $6 per hour base plus commission.",
+    "Shifts are US time zones, 9am to 9pm EST, with rotating weekends.",
+    "Zendesk or HubSpot experience asked for."
+   ],
+   "paid_hours": "Shifts cover 9am to 9pm EST every day, which in Cairo is 4pm to 4am, with rotating weekends.",
+   "required_overlap": "US time zones, so the Cairo working day is the evening and night.",
+   "pay_status": "Stated: $6/hour base plus commission, roughly $1,040 a month at 40 hours. That is above his 5,000 EGP/month floor.",
+   "limits_touched": [
+    "The shift window is the Cairo evening and night, well beyond the 3-7pm overlap he offered.",
+    "Rotating weekends.",
+    "Hourly base of $6 with commission rather than a fixed salary.",
+    "HubSpot is not on his CV."
+   ],
+   "risk_flags": [
+    "US shift window into the Cairo night",
+    "Rotating weekends",
+    "Hourly pay with commission",
+    "HubSpot experience missing"
+   ],
+   "match_reasons": [
+    "His day is high-volume inbound support across chat, email and voice",
+    "Retention and save conversations are part of his Vodafone work",
+    "He handles 50+ contacts a day with 95%+ QA",
+    "Fully remote and Egypt is the named location"
+   ],
+   "matching_skills": [
+    "Inbound support",
+    "Chat and email",
+    "De-escalation",
+    "CRM documentation",
+    "Upsell conversations",
+    "English"
+   ],
+   "skill_gaps": [
+    "HubSpot specifically",
+    "Night and weekend availability"
+   ],
+   "added_at": "2026-12-17T07:47:00Z",
+   "application_submitted": "2026-12-24"
+  },
+  {
+   "id": "job-2026-12-19-001",
+   "company": "Soum",
+   "title": "Commercial Analyst (Pricing, Cars)",
+   "category": "Data / Commercial Analysis",
+   "location": "Remote (Cairo, Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "junior",
+   "description": "Pricing analyst for Soum's used-car vertical: monitor inventory, pricing, aging and sales performance, benchmark car prices against the market and competitors, recommend price adjustments, build and maintain pricing and inventory reports and dashboards, and work with the Supply, Sales and Operations teams on pricing decisions.",
+   "requirements": [
+    "1-3 years in pricing, business analysis, commercial analytics, inventory analysis or a related field",
+    "Experience working with large datasets and performance reporting",
+    "Strong analytical and problem-solving skills with attention to detail",
+    "Ability to turn large datasets into clear insights",
+    "Automotive, e-commerce, retail or marketplace experience preferred",
+    "Strong Arabic and English communication"
+   ],
+   "source_url": "https://jobs.lever.co/soum/609de7b6-2c11-4280-8c4c-d448f6d53f92",
+   "official_company_url": "https://jobs.lever.co/soum",
+   "application_url": "https://jobs.lever.co/soum/609de7b6-2c11-4280-8c4c-d448f6d53f92",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Soum's own Lever board on 19 Dec 2026: Commercial Analyst, Cairo, Remote, Full-time, listed under Commercial. The page describes the role internally as the Pricing Analyst for the cars vertical.",
+   "match_score": 61,
+   "fit_label": "Possible match on the reporting and analysis side; no pricing, inventory or automotive background",
+   "official_page_proves": [
+    "Live on jobs.lever.co/soum, checked 19 Dec 2026.",
+    "Cairo, remote, full time.",
+    "The work is pricing and inventory analysis for used cars: benchmarking, price recommendations, dashboards.",
+    "Asks for 1-3 years in pricing, business analysis, commercial analytics or inventory analysis.",
+    "Salary not stated."
+   ],
+   "paid_hours": "Full-time, remote from Cairo. Working hours are not stated on the posting.",
+   "required_overlap": "Cairo-based role, so no time-zone gap is named.",
+   "pay_status": "Not stated on the posting. No pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Pricing and inventory analysis is not work he has done.",
+    "Automotive or marketplace experience is preferred and he has none.",
+    "Salary not stated."
+   ],
+   "risk_flags": [
+    "No pricing or inventory analysis experience",
+    "Automotive market knowledge preferred",
+    "Salary not stated"
+   ],
+   "match_reasons": [
+    "Junior band at 1-3 years, which suits his three and a half years in support rather than excluding him",
+    "Reporting and turning data into clear answers is close to the QA and reporting work he did",
+    "Arabic and English, which the role requires",
+    "Remote from Cairo with no night shift named"
+   ],
+   "matching_skills": [
+    "Arabic and English",
+    "data analysis and reporting in Google Sheets",
+    "QA-grade attention to detail",
+    "documenting findings for others"
+   ],
+   "skill_gaps": [
+    "pricing strategy",
+    "inventory and aging analysis",
+    "automotive market knowledge",
+    "BI dashboards beyond spreadsheets"
+   ],
+   "added_at": "2026-12-19T07:50:00Z"
+  },
+  {
+   "id": "job-2026-12-20-001",
+   "company": "Scale Army Careers (staffing agency, unnamed U.S. client)",
+   "title": "Junior Customer Specialist - Onboarding",
+   "category": "Operations / Customer Onboarding",
+   "location": "Remote (Africa, Middle East and Eastern Europe)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": "1,000 USD per month",
+   "currency": "USD",
+   "salary_period": "month",
+   "seniority": "entry",
+   "description": "Onboarding specialist for a U.S. tax-software platform: run live Zoom onboarding and kickoff calls, host office hours and team training, follow up with customers who miss or stall, and keep onboarding stages current in HubSpot.",
+   "requirements": [
+    "2+ years in customer onboarding, customer success, implementation, technical customer support or a similar customer-facing role",
+    "Experience explaining technical products or software platforms to customers",
+    "Managing several customers and onboarding processes at once",
+    "Comfortable running live calls and training on Zoom",
+    "Comfortable with a CRM; HubSpot preferred",
+    "Tax software or tax preparation experience preferred",
+    "Based in LATAM, Africa or Eastern Europe, working U.S. client hours"
+   ],
+   "source_url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/7fdbe49f-72bb-4a00-af98-db2ffc1bb5f6",
+   "official_company_url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers",
+   "application_url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/7fdbe49f-72bb-4a00-af98-db2ffc1bb5f6",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Scale Army Careers' own Ashby board on 24 Dec 2026: Junior Customer Specialist - Onboarding, Operations, $1,000 per month, open to candidates in LATAM, Africa and Eastern Europe, U.S. client hours. The pay was cut from $1,500-$1,800 between 20 and 24 Dec, and the title changed from Customer Specialist - Onboarding to Junior Customer Specialist - Onboarding.",
+   "match_score": 66,
+   "fit_label": "Possible match on the customer-facing work; the shift runs into the Cairo night and the end client is unnamed",
+   "official_page_proves": [
+    "Live on jobs.ashbyhq.com/Scale%20Army%20Careers, checked 20 Dec 2026.",
+    "Pay stated as $1,500-$1,800 per month.",
+    "Open to candidates in LATAM, Africa and Eastern Europe; Egypt is inside that.",
+    "Shift is 9:00 to 17:00 staggered Central Time, which is 5pm to 1am in Cairo.",
+    "Asks 2+ years in onboarding, customer success, implementation or technical support.",
+    "The hiring company is a staffing agency; the client is a U.S. tax-software platform and is not named."
+   ],
+   "paid_hours": "Full time on staggered U.S. Central Time shifts, 9am to 5pm CT, which lands 5pm to 1am in Cairo.",
+   "required_overlap": "Fully inside U.S. Central Time working hours, so it runs through the Cairo evening and past midnight.",
+   "pay_status": "Stated at $1,000 a month as of 24 Dec, down from the $1,500-$1,800 first shown on 20 Dec. Still well above his 5,000 EGP floor.",
+   "limits_touched": [
+    "The shift ends at 1am Cairo, which sits outside the 3-7pm Cairo overlap he gave as his limit.",
+    "HubSpot is preferred and he has none.",
+    "Tax software experience is preferred and he has none.",
+    "The employer is a staffing agency and the end client is not named."
+   ],
+   "risk_flags": [
+    "Evening shift to 1am Cairo",
+    "Unnamed end client behind a staffing agency",
+    "HubSpot and tax software gaps"
+   ],
+   "match_reasons": [
+    "Customer-facing ownership, follow-up and case chasing is his daily work",
+    "Comfortable on live calls from his Vodafone voice support",
+    "2+ years requirement, which he clears with three and a half",
+    "Pay stated and well above his floor"
+   ],
+   "matching_skills": [
+    "live customer calls",
+    "case follow-up and escalation",
+    "explaining products to non-technical customers",
+    "juggling several conversations at once",
+    "English"
+   ],
+   "skill_gaps": [
+    "HubSpot",
+    "onboarding pipeline management",
+    "tax software",
+    "CRM reporting"
+   ],
+   "added_at": "2026-12-20T07:56:00Z"
+  },
+  {
+   "id": "job-2026-12-21-001",
+   "company": "T63 (staffing agency, client RightNow)",
+   "title": "Live Operation Agent",
+   "category": "Operations / Live Operations",
+   "location": "Remote (Cairo, Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "junior",
+   "description": "Live operations for a food and quick-commerce delivery app: track orders from placement to delivery, reassign stuck orders to couriers, monitor acceptance rates and cancellations by zone, handle rider issues, coordinate with restaurants and vendors on delays and stock, and resolve live customer problems such as late, wrong or missing items with refunds and re-deliveries.",
+   "requirements": [
+    "Bachelor's degree or equivalent, or equivalent practical experience",
+    "1-3 years in live operations, dispatch, logistics, customer support or a similar real-time role",
+    "Fluent Arabic and good English",
+    "Comfortable with live dashboards, maps and dispatch tools",
+    "Excel or Google Sheets at filters, pivot tables and basic formulas",
+    "Experience in food delivery, quick commerce or e-commerce operations is a plus"
+   ],
+   "source_url": "https://apply.workable.com/t63/j/85300075E3",
+   "official_company_url": "https://apply.workable.com/t63",
+   "application_url": "https://apply.workable.com/t63/j/85300075E3",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on T63's own Workable board on 21 Dec 2026: Live Operation agent, Remote, Full time, Cairo, Cairo Governorate, Egypt, with the full responsibilities and requirements listed.",
+   "match_score": 71,
+   "fit_label": "Strong match on real-time customer resolution and tooling; dispatch and logistics are new",
+   "official_page_proves": [
+    "Live on apply.workable.com/t63, checked 21 Dec 2026.",
+    "Remote, full time, Cairo, Egypt.",
+    "Work is live order monitoring, courier reassignment, vendor coordination and live customer issue resolution.",
+    "Asks 1-3 years in live operations, dispatch, logistics or a real-time support role.",
+    "Fluent Arabic and good English; Google Sheets required.",
+    "Salary not stated."
+   ],
+   "paid_hours": "Full-time. The posting names peak coverage at lunch, dinner, Ramadan evenings and weekends but does not state the shift pattern.",
+   "required_overlap": "Cairo-based role for a Cairo-market delivery app, so no time-zone gap is named.",
+   "pay_status": "Not stated on the posting. No pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Dispatch and courier fleet management are not work he has done.",
+    "Peak-hour coverage including evenings and weekends is named.",
+    "Salary not stated.",
+    "The employer is a staffing agency and the delivery app is described as an example client."
+   ],
+   "risk_flags": [
+    "Evening and weekend peak coverage",
+    "No dispatch or logistics experience",
+    "Salary not stated",
+    "Agency placement"
+   ],
+   "match_reasons": [
+    "Real-time queue work is exactly his Vodafone day: 50+ contacts, 3-5 concurrent chats, time-critical resolution",
+    "1-3 years requirement, which he clears",
+    "Arabic native and English professional, both required",
+    "Google Sheets at the level asked",
+    "Junior operations step from support, which is his stated first priority"
+   ],
+   "matching_skills": [
+    "real-time case handling",
+    "customer issue resolution and refunds",
+    "escalation and cross-team coordination",
+    "Google Sheets",
+    "Arabic and English"
+   ],
+   "skill_gaps": [
+    "dispatch and rider fleet management",
+    "live order dashboards and maps",
+    "food delivery operations"
+   ],
+   "added_at": "2026-12-21T07:37:00Z",
+   "application_submitted": "2026-12-22"
+  },
+  {
+   "id": "job-2026-12-21-002",
+   "company": "Scale Army Careers (staffing agency, unnamed U.S. client)",
+   "title": "E-commerce Support Rep",
+   "category": "Customer Support",
+   "location": "Remote (Africa, Middle East and Eastern Europe)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry",
+   "description": "First point of contact for an e-commerce client across phone, email and chat: answer order, product, pricing, shipping, freight, returns and warranty questions, process orders, changes, cancellations, refunds and claims in the client's systems, coordinate with carriers and internal teams, and keep customers updated.",
+   "requirements": [
+    "Entry level; organised, dependable and proactive",
+    "Customer service across phone, email and chat",
+    "Accurate order processing and record keeping",
+    "Based in LATAM, Africa or Eastern Europe, working U.S. client hours"
+   ],
+   "source_url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/a54394ed-6c0d-47eb-9769-989785b482d9",
+   "official_company_url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers",
+ "schema_version": 1,
+ "generated_at": "2026-12-25T08:03:00Z",
+ "generated_by": "Instinct",
+ "notes": "25 Dec 2026: 16 published listings were rechecked on official pages and still displayed their job descriptions. JustMarkets, retained for reference only, was not rechecked. No new verified roles were added. The Scale Army Junior Customer Specialist - Onboarding listing still shows $1,000/month.",
+ "jobs": [
+  {
+   "id": "job-2026-12-07-004",
+   "company": "Spiralyze",
+   "title": "Junior Analytics Specialist",
+   "category": "Remote Data and Analytics",
+   "location": "Remote (Cairo, Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": null,
+   "salary": 800,
+   "currency": "USD",
+   "salary_period": "month",
+   "seniority": "entry",
+   "description": "Entry-level web analytics role at a US A/B testing agency: study client website data and build reports in Google Sheets and analytics tools, detect data anomalies and find root causes, gather reporting requirements from project managers, maintain a database of reports, and spot A/B test opportunities. Full time, with a required daily overlap of 8:00-12:00 EST (15:00-19:00 Cairo). Pay is stated as USD 800-1,200 per month.",
+   "requirements": [
+    "Strong working knowledge of Google Sheets",
+    "Fluent spoken and written English",
+    "Quick learner across a wide range of client tools",
+    "Strong data literacy and attention to detail",
+    "Nice to have: GA4 and CRM tools such as HubSpot, Marketo or Salesforce",
+    "Nice to have: around one year of analytics experience"
+   ],
+   "source_url": "https://spiralyze.pinpointhq.com/en/postings/7e3576e5-4946-4268-b50d-562432278c3f",
+   "official_company_url": "https://spiralyze.pinpointhq.com",
+   "application_url": "https://spiralyze.pinpointhq.com/en/postings/7e3576e5-4946-4268-b50d-562432278c3f",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on Spiralyze's own Pinpoint careers page (spiralyze.pinpointhq.com), re-checked live 8 Dec 2026. The page states Remote (Cairo), fully remote, Full Time, pay USD 800-1,200 per month, flexible hours with a required overlap of 8am-12pm EST, and Google Sheets as a requirement. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
+   "match_score": 70,
+   "fit_label": "Strong on role; Sheets gap and a fixed daily EST overlap",
+   "official_page_proves": [
+    "The posting is live on spiralyze.pinpointhq.com, checked 7 Dec 2026.",
+    "Remote (Cairo), fully remote, full time.",
+    "Pay stated as USD 800-1,200 per month.",
+    "A required daily overlap of 8:00-12:00 EST (15:00-19:00 Cairo); the rest of the hours are flexible.",
+    "Google Sheets is a stated requirement.",
+    "Total weekly hours are not stated."
+   ],
+   "paid_hours": "Full time; total weekly hours are not stated on the posting.",
+   "required_overlap": "A required 4-hour daily overlap, 8:00-12:00 EST, which is 15:00-19:00 Cairo. That is the overlap window, not the length of the working day.",
+   "pay_status": "Stated as a range of USD 800-1,200 per month; the lower bound is recorded in the salary field.",
+   "limits_touched": [
+    "Full time plus a mandatory 4-hour daily overlap; the total-hours question is still open.",
+    "Google Sheets is a stated requirement and is not on his CV."
+   ],
+   "match_reasons": [
+    "STRONG ON ROLE.",
+    "Entry-level analytics role that fits his move from support into data work",
+    "Python, Pandas, scraping and reporting tools are on his CV",
+    "He already did analysis at Vodafone: found repeat-billing patterns and cut repeat contacts by 18%",
+    "Pay is stated: USD 800-1,200 per month"
+   ],
+   "matching_skills": [
+    "Data analysis and reporting",
+    "Python (Pandas, NumPy)",
+    "Web scraping and data extraction",
+    "Data cleaning and structuring",
+    "Reporting and documentation",
+    "English"
+   ],
+   "skill_gaps": [
+    "Google Sheets is a stated requirement and is not on his CV",
+    "No GA4 or CRM tool experience",
+    "No formal analyst job title"
+   ],
+   "risk_flags": [
+    "Full time plus a required 4-hour daily overlap, 8am-12pm EST (3pm-7pm Cairo)",
+    "Google Sheets will be tested in the process",
+    "US agency, no Egyptian employment benefits",
+    "Pay band starts at USD 800"
+   ],
+   "added_at": "2026-12-07T12:10:00Z"
+  },
+  {
+   "id": "job-2026-12-06-001",
+   "company": "Manara",
+   "title": "Technical Support Specialist (Egypt)",
+   "category": "Remote Customer Support",
+   "location": "Remote (Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "full-time",
+   "weekly_hours": 40,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry-mid",
+   "description": "Main support contact for Egyptian learners and educators on a new Google-partnered program. Own chat, email and WhatsApp conversations, write help articles in English and Arabic, improve the chatbot, build HubSpot dashboards and workflows, support on-site coordinators. Full-time, 8 hours/day, flexible schedule that may split across mornings and evenings.",
+   "requirements": [
+    "Native Arabic, Modern Standard Arabic and Egyptian dialect",
+    "Excellent English",
+    "1+ years customer or technical support",
+    "Hands-on HubSpot (tickets, workflows, dashboards)",
+    "Support automation experience (chatbots, canned responses)",
+    "Help-center article writing",
+    "User activation or community management"
+   ],
+   "source_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
+   "official_company_url": "https://manara.breezy.hr/",
+   "application_url": "https://manara.breezy.hr/p/9cb747f94240-technical-support-specialist",
+   "posted_date": "2026-11-26",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Re-checked live on Manara's own Breezy HR careers page (manara.breezy.hr) on 7 Dec 2026; the page still states Remote (Egypt), full-time, 8 hours/day, with a schedule that may split across mornings and evenings. Salary is not stated. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
+   "match_score": 68,
+   "fit_label": "Possible match - needs review",
+   "official_page_proves": [
+    "The posting is live on manara.breezy.hr, re-checked 7 Dec 2026.",
+    "Remote (Egypt), full-time, 8 hours per day.",
+    "The schedule may split across mornings and evenings.",
+    "Salary is not stated."
+   ],
+   "paid_hours": "40 hours per week, 8 hours per day (stated).",
+   "required_overlap": "None stated; the schedule may split across mornings and evenings.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "8 hours per day full-time raises the same unresolved hours question as the other full-time roles.",
+    "The split morning/evening schedule touches his two-days-off limit.",
+    "Pay is not stated."
+   ],
+   "match_reasons": [
+    "POSSIBLE MATCH, NEEDS REVIEW. Not a recommendation: score is below 70.",
+    "3+ years of chat and email support at Vodafone UK",
+    "Native Arabic and professional English",
+    "Remote and Egypt-based",
+    "Python and reporting skills help with dashboards and automation"
+   ],
+   "matching_skills": [
+    "Customer and technical support",
+    "Chat and email",
+    "Arabic and English",
+    "Escalation and issue reporting",
+    "Reporting"
+   ],
+   "skill_gaps": [
+    "No HubSpot experience on his CV",
+    "No chatbot setup or knowledge-base writing experience on his CV",
+    "No community management experience"
+   ],
+   "risk_flags": [
+    "Full-time 8 hours/day",
+    "Split morning and evening schedule",
+    "Salary not stated"
+   ],
+   "added_at": "2026-12-06T17:50:00Z"
+  },
+  {
+   "id": "job-2026-12-08-001",
+   "company": "TSMG Holding",
+   "title": "Team Coordinator (Remote, Egypt)",
+   "category": "Remote Operations / Coordination",
+   "location": "Remote (Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "not stated",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry-mid",
+   "description": "Team Coordinator for an AI/ML data-collection project: usability testing and structured image data collection for medical consumer devices (blood pressure monitors, glucose meters, weight scales). Coordinate local participants, support onboarding, schedule sessions, support device logistics and procurement, and keep metadata and documentation accurate. Listed as Remote in Egypt under the AI/ML Data Collection department.",
+   "requirements": [
+    "Previous coordination or training experience is a plus, not required",
+    "Strong organisational and multitasking skills",
+    "Excellent English",
+    "Local language preferred but not mandatory",
+    "Ability to work independently",
+    "Availability to support onboarding and operational activities as needed"
+   ],
+   "source_url": "https://jobs.lever.co/tsmg/b5809f05-3fb5-4328-8001-1eff63dc2242",
+   "official_company_url": "https://jobs.lever.co/tsmg",
+   "application_url": "https://jobs.lever.co/tsmg/b5809f05-3fb5-4328-8001-1eff63dc2242",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on TSMG's own Lever board (jobs.lever.co/tsmg) on 8 Dec 2026. The page states Remote in Egypt, department AI/ML Data Collection, and lists coordination, onboarding, scheduling and logistics duties. Employment type, hours, pay and project duration are not stated. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
+   "match_score": 72,
+   "fit_label": "Strong on role; hours, pay and duration unstated",
+   "official_page_proves": [
+    "The posting is live on jobs.lever.co/tsmg, checked 8 Dec 2026.",
+    "Remote in Egypt; department AI/ML Data Collection.",
+    "Duties: coordinate participants, support onboarding, schedule sessions, support device logistics, keep metadata and documentation accurate.",
+    "Coordination or training experience is listed as a plus, not a requirement.",
+    "Employment type, weekly hours, pay and project duration are not stated on the posting."
+   ],
+   "paid_hours": "Not stated. The posting only says availability to support onboarding and operational activities as needed.",
+   "required_overlap": "None stated. The company is headquartered in Warsaw, Poland, so some European-hours overlap is likely but is not written on the posting.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Employment type and hours are unstated: this may be a project-based or short-term engagement, which his brief does not rule out but should be checked before applying.",
+    "Pay is not stated.",
+    "The work is participant coordination for a medical-device data-collection project, not a general operations role."
+   ],
+   "match_reasons": [
+    "NEEDS REVIEW ON TERMS. Role fit is strong; hours, pay and duration are unknown.",
+    "Coordination experience is only a plus, so his 3.5 years of queue ownership and onboarding clears the bar",
+    "Onboarding, scheduling and documentation are exactly what he did at Vodafone (4 hires onboarded, SOP ownership)",
+    "Remote in Egypt, English-first, Arabic preferred",
+    "No years-of-experience gate and no degree requirement"
+   ],
+   "matching_skills": [
+    "Onboarding and mentoring",
+    "Scheduling and follow-ups",
+    "Documentation and SOPs",
+    "Multitasking across threads",
+    "English and Arabic",
+    "Remote work"
+   ],
+   "skill_gaps": [
+    "No formal project-coordination title on his CV",
+    "Device logistics and procurement are new"
+   ],
+   "risk_flags": [
+    "Employment type, hours and pay unstated",
+    "Project-based data-collection work, so duration may be short",
+    "Warsaw-headquartered employer; time-zone overlap not specified",
+    "No stated path beyond the project"
+   ],
+   "added_at": "2026-12-08T07:50:00Z"
+  },
+  {
+   "id": "job-2026-12-08-002",
+   "company": "ErthDev",
+   "title": "Operations Coordinator (Part-time, Remote Egypt)",
+   "category": "Remote Operations / Coordination",
+   "location": "Remote (Egypt)",
+   "remote_type": "remote",
+   "eligible_countries": [
+    "Egypt"
+   ],
+   "employment_type": "part-time",
+   "weekly_hours": null,
+   "salary": null,
+   "currency": "",
+   "salary_period": "month",
+   "seniority": "entry-mid",
+   "description": "Operations Coordinator at a remote-first software company: coordinate internal workflows and follow-ups, support onboarding logistics and tooling access with People/IT, maintain checklists, calendars and vendor communications, organise documentation, track recurring tasks to completion, coordinate cross-team requests, identify process friction and assist leadership with operational reporting. Fully remote from Egypt, part-time, flexible hours with collaboration overlap, optional Cairo office access.",
+   "requirements": [
+    "Strong organisation and follow-through",
+    "Excellent written communication",
+    "Manage multiple threads without dropping details",
+    "Comfortable with remote tools and async coordination",
+    "Practical problem-solving",
+    "Professional discretion",
+    "Process documentation habits",
+    "Operations coordinator, office manager or chief-of-staff support experience is valuable (not required)"
+   ],
+   "source_url": "https://www.erthdev.com/en/careers/operations-coordinator",
+   "official_company_url": "https://www.erthdev.com/en/careers",
+   "application_url": "https://www.erthdev.com/en/careers/operations-coordinator",
+   "posted_date": "",
+   "deadline": "",
+   "last_verified": "2026-12-25",
+   "verification_status": "verified",
+   "verification_evidence": "Live on ErthDev's own careers page (erthdev.com/en/careers/operations-coordinator) on 8 Dec 2026. The page states Egypt, fully remote, part-time, flexible hours with collaboration overlap, and lists benefits including paid annual and sick leave, performance bonuses, medical insurance and equipment support. Pay is not stated. Re-checked 2026-12-10: the posting still resolves on the same official page with the same role and location details.",
+   "match_score": 69,
+   "fit_label": "Possible match - needs review",
+   "official_page_proves": [
+    "The posting is live on erthdev.com, checked 8 Dec 2026.",
+    "Location Egypt, fully remote, part-time, flexible hours with collaboration overlap; Cairo office access optional.",
+    "Duties: internal workflow coordination and follow-ups, onboarding logistics and tooling access, checklists/calendars/vendor comms, documentation, cross-team requests, operational reporting.",
+    "Experience as an operations coordinator, office manager or chief-of-staff support is described as valuable, not required.",
+    "Benefits are listed; pay is not stated."
+   ],
+   "paid_hours": "Part-time, hours per week not stated. Flexible hours with collaboration overlap.",
+   "required_overlap": "Collaboration overlap required but not quantified.",
+   "pay_status": "Not stated on the posting. Unchecked; no pay-floor check is possible from an unstated figure.",
+   "limits_touched": [
+    "Pay is not stated.",
     "Hours per week are unstated, so it cannot be confirmed against his 6-hour-day statement.",
     "The employer is very new (domain registered June 2026) with a small public footprint; that is a risk flag, not a rule against applying."
    ],
@@ -416,7 +1652,7 @@
    "application_url": "https://apply.workable.com/platinum-list/j/9BFA94D75D/",
    "posted_date": "2026-11-09",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on Platinumlist's own Workable board on 10 Dec 2026, posted 9 Nov 2026. The posting states Egypt (Remote), full-time, customer support, native Arabic with fluent English, minimum 2 years customer service, and multi-channel work including calls, email, WhatsApp, social media and Intercom. Salary is not stated.",
    "match_score": 76,
@@ -490,7 +1726,7 @@
    "application_url": "https://jobs.lever.co/soum/80134549-dcd6-4878-b96f-bc0414ce2862",
    "posted_date": "2026-07-21",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on Soum's own Lever board (jobs.lever.co/soum) on 10 Dec 2026, posted 21 Jul 2026. The posting lists Remote and Cairo as locations, full-time, rotational shifts including weekends, and describes Tier 1 ticket ownership with refund and payment reversal authority. Salary is not stated.",
    "match_score": 74,
@@ -560,7 +1796,7 @@
    "application_url": "https://respond-io.breezy.hr/p/042f2069a059-technical-customer-support-emea",
    "posted_date": "2025-10-15",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on respond.io's own Breezy board on 10 Dec 2026. The page names the role Technical Customer Support (EMEA - Arabic Speaker), marks it remote, and the structured data lists Egypt as an eligible applicant country. The posting date shown is 15 Oct 2025, so it is a long-running requisition. Salary is not stated.",
    "match_score": 71,
@@ -633,7 +1869,7 @@
    "application_url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4389817009",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on AspenView Technology Partners' own Greenhouse board on 10 Dec 2026. The page states Egypt, Jordan and UAE, fully remote, full-time 40 hours a week, a contract engagement of up to 8 months, BYOD, and Arabic language analysis work on multilingual classifiers. Salary is not stated.",
    "match_score": 68,
@@ -704,7 +1940,7 @@
    "application_url": "https://job-boards.greenhouse.io/utt/jobs/4517773009",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "cross-checked",
    "verification_evidence": "Live on the Greenhouse board with token 'utt' on 10 Dec 2026; the page header names Indeed and the role, Cairo Egypt, fully remote, full-time, department Operations. Because the board token and the named employer differ, who the actual employing entity is should be confirmed before applying. Salary is not stated.",
    "match_score": 68,
@@ -738,7 +1974,7 @@
    ],
    "skill_gaps": [
     "No business-analyst job title or requirements-gathering experience",
-    "CST hours clash with his stated availability",
+    "The posting calls for U.S. Central Time hours.",
     "Payments domain is new"
    ],
    "risk_flags": [
@@ -775,7 +2011,7 @@
    "application_url": "https://apply.workable.com/pavago/j/F60E5C4A5B/",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on Pavago's own Workable board on 12 Dec 2026, titled Customer Service Representative, full-time, remote, U.S. client business hours. The posting does not state which countries are eligible and does not state pay.",
    "match_score": 73,
@@ -819,8 +2055,7 @@
     "Zendesk specifically (he used Vodafone's CRM)",
     "No named experience with U.S. customers"
    ],
-   "added_at": "2026-12-12T07:47:00Z",
-   "application_submitted": "2026-12-22"
+   "added_at": "2026-12-12T07:47:00Z"
   },
   {
    "id": "job-2026-12-12-002",
@@ -852,7 +2087,7 @@
    "application_url": "https://apply.workable.com/j/7447E2293D",
    "posted_date": "2026-10-12",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on Workable on 12 Dec 2026, company Gilbert-pharmaceuticals, location Egypt, workplace Remote, published 12 Oct 2026. The posting says remote and international candidates welcome, full-time independent contractor, compensation to be confirmed.",
    "match_score": 64,
@@ -928,7 +2163,7 @@
    "application_url": "https://ats.rippling.com/community-phone-careers/jobs/6953087e-1764-40b2-b8b9-26dd830f3be3",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on Community Phone's own Rippling careers board on 17 Dec 2026, rendered in a browser: title Customer Support Representative - Egypt, Remote (Egypt), Y Combinator-backed company. Pay stated as $6/hour base plus commission, shifts US time zones between 9am and 9pm EST with rotating weekends.",
    "match_score": 76,
@@ -942,7 +2177,7 @@
    ],
    "paid_hours": "Shifts cover 9am to 9pm EST every day, which in Cairo is 4pm to 4am, with rotating weekends.",
    "required_overlap": "US time zones, so the Cairo working day is the evening and night.",
-   "pay_status": "Stated: $6/hour base plus commission, roughly $1,040 a month at 40 hours. That is above his 5,000 EGP/month floor.",
+   "pay_status": "Stated: $6/hour base plus commission, roughly $1,040 a month at 40 hours.",
    "limits_touched": [
     "The shift window is the Cairo evening and night, well beyond the 3-7pm overlap he offered.",
     "Rotating weekends.",
@@ -1005,7 +2240,7 @@
    "application_url": "https://jobs.lever.co/soum/609de7b6-2c11-4280-8c4c-d448f6d53f92",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on Soum's own Lever board on 19 Dec 2026: Commercial Analyst, Cairo, Remote, Full-time, listed under Commercial. The page describes the role internally as the Pricing Analyst for the cars vertical.",
    "match_score": 61,
@@ -1081,14 +2316,14 @@
    "application_url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/7fdbe49f-72bb-4a00-af98-db2ffc1bb5f6",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on Scale Army Careers' own Ashby board on 24 Dec 2026: Junior Customer Specialist - Onboarding, Operations, $1,000 per month, open to candidates in LATAM, Africa and Eastern Europe, U.S. client hours. The pay was cut from $1,500-$1,800 between 20 and 24 Dec, and the title changed from Customer Specialist - Onboarding to Junior Customer Specialist - Onboarding.",
    "match_score": 66,
    "fit_label": "Possible match on the customer-facing work; the shift runs into the Cairo night and the end client is unnamed",
    "official_page_proves": [
-    "Live on jobs.ashbyhq.com/Scale%20Army%20Careers, checked 20 Dec 2026.",
-    "Pay stated as $1,500-$1,800 per month.",
+    "Live on Scale Army Careers' own Ashby board, checked 25 Dec 2026.",
+    "Pay listed at $1,000 per month.",
     "Open to candidates in LATAM, Africa and Eastern Europe; Egypt is inside that.",
     "Shift is 9:00 to 17:00 staggered Central Time, which is 5pm to 1am in Cairo.",
     "Asks 2+ years in onboarding, customer success, implementation or technical support.",
@@ -1096,7 +2331,7 @@
    ],
    "paid_hours": "Full time on staggered U.S. Central Time shifts, 9am to 5pm CT, which lands 5pm to 1am in Cairo.",
    "required_overlap": "Fully inside U.S. Central Time working hours, so it runs through the Cairo evening and past midnight.",
-   "pay_status": "Stated at $1,000 a month as of 24 Dec, down from the $1,500-$1,800 first shown on 20 Dec. Still well above his 5,000 EGP floor.",
+   "pay_status": "Stated at $1,000 a month as of 24 Dec, down from the $1,500-$1,800 first shown on 20 Dec.",
    "limits_touched": [
     "The shift ends at 1am Cairo, which sits outside the 3-7pm Cairo overlap he gave as his limit.",
     "HubSpot is preferred and he has none.",
@@ -1159,7 +2394,7 @@
    "application_url": "https://apply.workable.com/t63/j/85300075E3",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on T63's own Workable board on 21 Dec 2026: Live Operation agent, Remote, Full time, Cairo, Cairo Governorate, Egypt, with the full responsibilities and requirements listed.",
    "match_score": 71,
@@ -1206,8 +2441,7 @@
     "live order dashboards and maps",
     "food delivery operations"
    ],
-   "added_at": "2026-12-21T07:37:00Z",
-   "application_submitted": "2026-12-22"
+   "added_at": "2026-12-21T07:37:00Z"
   },
   {
    "id": "job-2026-12-21-002",
@@ -1237,7 +2471,7 @@
    "application_url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/a54394ed-6c0d-47eb-9769-989785b482d9",
    "posted_date": "",
    "deadline": "",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "verification_status": "verified",
    "verification_evidence": "Live on Scale Army Careers' own Ashby board on 21 Dec 2026: E-commerce Support Rep, Customer & Admin Support, entry-level, open to candidates in LATAM, Africa and Eastern Europe, 9:00-17:00 U.S. Central Time.",
    "match_score": 74,
@@ -1255,7 +2489,7 @@
    "pay_status": "Not stated on the posting. No pay-floor check is possible from an unstated figure.",
    "limits_touched": [
     "The shift ends at 1am Cairo, outside the 3-7pm Cairo overlap he gave as his limit.",
-    "Pay is not stated, so the 5,000 EGP floor cannot be checked.",
+    "Pay is not stated.",
     "The employer is a staffing agency and the end client is unnamed."
    ],
    "risk_flags": [
@@ -1284,4 +2518,4 @@
    "added_at": "2026-12-21T07:37:00Z"
   }
  ]
-}
+  }
