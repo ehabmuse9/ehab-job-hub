@@ -502,6 +502,39 @@
     "job-2026-12-21-002"
    ],
    "notes": "16 published listings were rechecked on official pages and still displayed their job descriptions. JustMarkets was not rechecked. No new opportunities cleared verification. Scale Army Junior Customer Specialist - Onboarding still lists $1,000 per month. Thndr Phone Support Agent was excluded: its official listing specifies Hybrid / Cairo Office. Arpu Customer Support & Ops Team Leader was excluded as on-site and manager-level. Duplicate and unverified leads were not added."
+  },
+  {
+   "run_id": "run-2026-12-26",
+   "date": "2026-12-26",
+   "started_at": "2026-12-26T06:59:00Z",
+   "finished_at": "2026-12-26T08:12:00Z",
+   "candidates_reviewed": 16,
+   "verified": 2,
+   "newly_published": 2,
+   "rejected_or_skipped": 14,
+   "published_job_ids": [
+    "job-2026-12-26-001",
+    "job-2026-12-26-002"
+   ],
+   "rechecked_job_ids": [
+    "job-2026-12-07-004",
+    "job-2026-12-06-001",
+    "job-2026-12-08-001",
+    "job-2026-12-08-002",
+    "job-2026-12-10-002",
+    "job-2026-12-10-003",
+    "job-2026-12-10-004",
+    "job-2026-12-10-005",
+    "job-2026-12-10-006",
+    "job-2026-12-12-001",
+    "job-2026-12-12-002",
+    "job-2026-12-17-001",
+    "job-2026-12-19-001",
+    "job-2026-12-20-001",
+    "job-2026-12-21-001",
+    "job-2026-12-21-002"
+   ],
+   "notes": "All 16 published listings were re-opened in a browser and still display their descriptions. JustMarkets was removed: its Greenhouse job page now redirects to the board list with an error. Two new verified roles were added below the recommendation line (62 and 69). Rejected today: Aleph and PetroApp (hybrid), Farfetch and the two Envision roles (on-site in Cairo or Giza), Wahed (Mumbai hybrid), RYZ Labs (LATAM only), Rocket Money (US only), Correlation One (posting closed), Hire Hangar's two roles, Scale Army's E-commerce Operations Coordinator and 99brightminds (experience, degree or full US and Australia hours), and Pavago's Data Analyst (2+ years of SQL and BI). Spiralyze now shows a stated pay range of $800-$1,200 per month."
   }
  ]
 }
