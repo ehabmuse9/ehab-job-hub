@@ -570,6 +570,40 @@
     "job-2026-12-26-002"
    ],
    "notes": "All 18 published listings were re-opened in a browser and still display their descriptions. No pay changes. Two new verified roles were added below the recommendation line (66 and 61). Rejected today: Nasoft Business Analyst (requires documented ERP and SaaS business analysis), Scale Army Billing Systems Analyst and Salesforce Implementation Specialist (billing systems and Salesforce build experience), Dopay and Cequens (hybrid and on-site Cairo), Muller's Solutions (hybrid), Sardine (UAE-based), Hercules (engineering-level support, senior pay band), WorkMotion Supplier Manager (Europe-based) and YO AI Labs (implausible pay claims, aggregator only)."
+  },
+  {
+   "run_id": "run-2026-12-28",
+   "date": "2026-12-28",
+   "started_at": "2026-12-28T07:30:00Z",
+   "finished_at": "2026-12-28T07:40:00Z",
+   "candidates_reviewed": 8,
+   "verified": 0,
+   "newly_published": 0,
+   "rejected_or_skipped": 8,
+   "published_job_ids": [],
+   "rechecked_job_ids": [
+    "job-2026-12-07-004",
+    "job-2026-12-06-001",
+    "job-2026-12-08-001",
+    "job-2026-12-08-002",
+    "job-2026-12-10-002",
+    "job-2026-12-10-003",
+    "job-2026-12-10-004",
+    "job-2026-12-10-005",
+    "job-2026-12-10-006",
+    "job-2026-12-12-001",
+    "job-2026-12-12-002",
+    "job-2026-12-17-001",
+    "job-2026-12-19-001",
+    "job-2026-12-20-001",
+    "job-2026-12-21-001",
+    "job-2026-12-21-002",
+    "job-2026-12-26-001",
+    "job-2026-12-26-002",
+    "job-2026-12-27-001",
+    "job-2026-12-27-002"
+   ],
+   "notes": "All 20 published listings were re-opened in a browser and still display their descriptions. No pay changes. Nothing new cleared the bar today. Rejected: Smart Return Business Analyst (three years of business analysis required), T63 Project Coordinator and T63 Technical Support Engineer (on-site, and a mechanical engineering degree), T63 Video Detection Analysts (remote but EGP 20/hour over six days a week comes to about EGP 4,160 a month, under his floor, with unpaid training and rotating shifts), Hire Hangar MSP Technical Support Specialist (MSP experience mandatory, US time zones), Preply Egypt January repost (already applied), and the Utt data analyst posting on the skipped Greenhouse board."
   }
  ]
 }
