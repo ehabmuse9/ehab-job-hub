@@ -604,6 +604,38 @@
     "job-2026-12-27-002"
    ],
    "notes": "All 20 published listings were re-opened in a browser and still display their descriptions. No pay changes. Nothing new cleared the bar today. Rejected: Smart Return Business Analyst (three years of business analysis required), T63 Project Coordinator and T63 Technical Support Engineer (on-site, and a mechanical engineering degree), T63 Video Detection Analysts (remote but EGP 20/hour over six days a week comes to about EGP 4,160 a month, under his floor, with unpaid training and rotating shifts), Hire Hangar MSP Technical Support Specialist (MSP experience mandatory, US time zones), Preply Egypt January repost (already applied), and the Utt data analyst posting on the skipped Greenhouse board."
+  },
+  {
+   "run_id": "run-2026-12-29",
+   "date": "2026-12-29",
+   "started_at": "2026-12-29T07:12:00Z",
+   "finished_at": "2026-12-29T07:20:00Z",
+   "candidates_reviewed": 5,
+   "verified": 0,
+   "newly_published": 0,
+   "rejected_or_skipped": 5,
+   "published_job_ids": [],
+   "rechecked_job_ids": [
+    "job-2026-12-07-004",
+    "job-2026-12-06-001",
+    "job-2026-12-08-001",
+    "job-2026-12-08-002",
+    "job-2026-12-10-002",
+    "job-2026-12-10-003",
+    "job-2026-12-10-004",
+    "job-2026-12-10-005",
+    "job-2026-12-12-001",
+    "job-2026-12-12-002",
+    "job-2026-12-17-001",
+    "job-2026-12-19-001",
+    "job-2026-12-20-001",
+    "job-2026-12-21-001",
+    "job-2026-12-26-001",
+    "job-2026-12-26-002",
+    "job-2026-12-27-001",
+    "job-2026-12-27-002"
+   ],
+   "notes": "18 listings rechecked and still live. Two were removed as closed: the Utt Business Analyst (CST) page now says the job is no longer open, and the Scale Army E-commerce Support Rep page now returns Job not found. No pay changes. Nothing new cleared the bar: ZainTECH Service Quality and Reporting Analyst is on-site in New Cairo, the T63 lighting support role requires lighting-industry tendering experience, TJM Labs Bot Support Specialist needs a pharmacy background, the Pavago Project Coordinator posting is gone, and the Envisiones Service Operations link no longer resolves."
   }
  ]
 }
